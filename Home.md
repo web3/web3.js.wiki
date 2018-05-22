@@ -1,1 +1,1 @@
-Welcome to the web3.js wiki!
+web3.js does not have a wiki
