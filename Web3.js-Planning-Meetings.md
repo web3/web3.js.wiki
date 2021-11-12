@@ -7,7 +7,7 @@
 <ul>
 <li>Added more test cases</li>
 <li>Switched ethers.js for hashing encoding tests</li>
-<li>&nbsp;&nbsp;&nbsp* We now use js-sha3 for tests</li>
+<li>We now use js-sha3 for tests</li>
 <li>Looking into open PRs and validation functions + testing</li>
 <br>
 <b>Junaid</br><br>
