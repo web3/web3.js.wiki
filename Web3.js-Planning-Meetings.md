@@ -17,10 +17,9 @@
 
 ***
 
-<b>Junaid</b><br>
-<ul>
-<li>Investigating why build sizes on 1.x are so large from previous. We are on the right track to find solution</li>
-<li>2 PRs waiting for approvals</li>
-<li>[#4496: init web3 eth accounts 4.x](https://github.com/ChainSafe/web3.js/pull/4496)</li>
-<li>[#4424: documentation update](https://github.com/ChainSafe/web3.js/issues/4424)</li>
-</ul>
+**Junaid**
+- Investigating why build sizes on 1.x are so large from previous. We are on the right track to find solution
+- 2 PRs waiting for approvals
+    - [#4496: init web3 eth accounts 4.x](https://github.com/ChainSafe/web3.js/pull/4496)
+    - [#4424: documentation update](https://github.com/ChainSafe/web3.js/issues/4424)
+
