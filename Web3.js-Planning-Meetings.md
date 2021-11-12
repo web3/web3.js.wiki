@@ -13,6 +13,7 @@
 <li>Switched ethers.js for hashing encoding tests</li>
 <li>We now use js-sha3 for tests</li>
 <li>Looking into open PRs and validation functions + testing</li>
+</ul>
 
 ***
 
