@@ -29,3 +29,19 @@
 - Before implementing fixes on `1.6.1`, package size is about 2.4mb (almost +1mb from `1.5.3`).
     - Fixes are just downgrading and fixing the versions
 - Still investigating to see how we can utilise the latest `ethereumjs` package while maintaining a small bundle size
+
+---
+
+**Phil**
+- CSCON[1] will include a presentation from Web3.js. Unsure at the moment what will be demoable by Dec 1, but goal is to at least present what we are working on as part of the 4.x rewrite and help users anticipate what to expect.
+- Web3js.org landing page being finalized for launch. Discussions still ongoing about how everything will connect together.
+- Initial plan to setup direct Web3JS Project &lt;&gt; Web3JS User communications. Anticipate a mailing list type newsletter for important updates focused specifically on web3.js
+- 
+
+## Additional Notes 
+- Phil: Main goal for this week is to fix up our release process and build issues with 1.x releases and expand release management tasks to the rest of the team. 
+
+- We should investigate [#4500 Nonce value is same when using two instance for two chains](https://github.com/ChainSafe/web3.js/issues/4500). Need to determine priority of this issue. Reproducable repo link provided by community member.
+
+- Junaid: We have duplicate issues under `web3-eth`. 
+    - Wyatt will close the duplicate issues and link to the epics.
