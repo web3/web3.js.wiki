@@ -1,7 +1,9 @@
-# Updates<br>
-**Wyatt**
-* Review PR for [SubscriptionManager and RequestManager (#4478)](https://github.com/ChainSafe/web3.js/pull/4478)
-* Merged into working web3-eth branch
+# October 26, 2021 Notes<br>
+<b>Wyatt</b>
+<ul>
+<li>Review PR for [SubscriptionManager and RequestManager (#4478)](https://github.com/ChainSafe/web3.js/pull/4478)</li>
+<li>Merged into working web3-eth branch</li>
+</ul>
 
 ***
 
