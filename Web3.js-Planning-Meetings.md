@@ -10,7 +10,7 @@
 <li>We now use js-sha3 for tests</li>
 <li>Looking into open PRs and validation functions + testing</li>
 <br>
-<b>Junaid</br><br>
+<b>Junaid</b><br>
 <ul>
 <li>Investigating why build sizes on 1.x are so large from previous. We are on the right track to find solution</li>
 </ul>
