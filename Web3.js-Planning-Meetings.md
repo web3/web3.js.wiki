@@ -1,5 +1,5 @@
 ## October 26, 2021 Notes
-<font size="24"><u>**Updates**</u></font><br><br>
+<u>**Updates**</u><br><br>
 **Wyatt**
 - Review PR for [SubscriptionManager and RequestManager (#4478)](https://github.com/ChainSafe/web3.js/pull/4478)
 - Merged into working web3-eth branch
@@ -38,7 +38,9 @@
 - Web3js.org landing page being finalized for launch. Discussions still ongoing about how everything will connect together.
 - Initial plan to setup direct Web3JS Project &lt;&gt; Web3JS User communications. Anticipate a mailing list type newsletter for important updates focused specifically on web3.js
 
-**Additional Notes** 
+---
+
+<u>*Additional Notes*<u/><br><br> 
 - Phil: Main goal for this week is to fix up our release process and build issues with 1.x releases and expand release management tasks to the rest of the team. 
 
 - We should investigate [#4500 Nonce value is same when using two instance for two chains](https://github.com/ChainSafe/web3.js/issues/4500). Need to determine priority of this issue. Reproducable repo link provided by community member.
@@ -46,9 +48,10 @@
 - Junaid: We have duplicate issues under `web3-eth`. 
     - Wyatt will close the duplicate issues and link to the epics.
 
-## October 12, 2021 Notes
-## Updates
+---
 
+## October 12, 2021 Notes
+<u>**Updates**</u><br><br>
 **Wyatt**
 - Eth consensus JSON RPC support complete (#4374)
     - Just need to write tests
