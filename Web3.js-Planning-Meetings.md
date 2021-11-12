@@ -1,4 +1,5 @@
 ## October 26, 2021 Notes
+## Updates
 **Wyatt**
 - Review PR for [SubscriptionManager and RequestManager (#4478)](https://github.com/ChainSafe/web3.js/pull/4478)
 - Merged into working web3-eth branch
@@ -36,7 +37,6 @@
 - CSCON[1] will include a presentation from Web3.js. Unsure at the moment what will be demoable by Dec 1, but goal is to at least present what we are working on as part of the 4.x rewrite and help users anticipate what to expect.
 - Web3js.org landing page being finalized for launch. Discussions still ongoing about how everything will connect together.
 - Initial plan to setup direct Web3JS Project &lt;&gt; Web3JS User communications. Anticipate a mailing list type newsletter for important updates focused specifically on web3.js
-- 
 
 ## Additional Notes 
 - Phil: Main goal for this week is to fix up our release process and build issues with 1.x releases and expand release management tasks to the rest of the team. 
@@ -45,3 +45,33 @@
 
 - Junaid: We have duplicate issues under `web3-eth`. 
     - Wyatt will close the duplicate issues and link to the epics.
+
+## October 12, 2021 Notes
+## Updates
+
+**Wyatt**
+- Eth consensus JSON RPC support complete (#4374)
+    - Just need to write tests
+- Need to coordinate and update with Junaid about JSON RPC types and other merge conflicts.
+- ESLint: Config package.json was hard-coded to specific versions, not `^x.x.x` which causing mismatch of diversion installs. Fix included with http package.
+- Http PR ready for review, will open up new PR for missing unit tests.
+
+---
+
+**Alex**
+- #4352: Added width for the function
+- #4351: Started working on bloom filters.
+
+---
+
+**Junaid**
+- web3-providers-ws:
+    - Need to add events and tests.
+- Few changes in web3 base class: RequestMethod
+    - Tailored for 1193 and not good for websocket
+- Approved #4455 and merged
+
+---
+
+**Nazar**
+- #4447, #4451, #4459 requesting reviews.
