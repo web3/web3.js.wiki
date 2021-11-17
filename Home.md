@@ -5,5 +5,5 @@ Web3.js is a collection of libraries which allow you to interact with a local or
 
 ***
 
-**Website:**<br>
-**Web3.js Zenhub Community Board:** 
+**Website:** Coming Soon!<br>
+**Web3.js Zenhub Community Board:** [Web3.js Community Issues Management Board](https://app.zenhub.com/workspaces/web3js-community-issues-management-612fd4e133c88b001205e29a/board?repos=24655114)
