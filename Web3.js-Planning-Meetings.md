@@ -85,6 +85,8 @@
 **Nazar**
 - #4447, #4451, #4459 requesting reviews.
 
+---
+
 ## September 26, 2021 Notes
 **Attendance**
 - Wyatt, Junaid, Nazar, Phil
@@ -133,6 +135,8 @@
 <u>*Additional Notes*<u/><br><br> 
 - Please input your thoughts on Nazar&#39;s discussion about using `Buffer` instead of `Uint8Array` 
 - Please input your thoughts on some inconsistencies among `hexToNumber` and `hexToNumberString` functions.
+
+---
 
 ## September 14, 2021 Notes
 **Attendance**
@@ -187,6 +191,8 @@
 <u>*Additional Notes*<u/><br><br> 
 - Wyatt: 4326 issue `baseFeePerGas` RPC returns hex string instead of BN number. This is a breaking change, how do we deal with this? Berlin code has been out for a while and hex string has been the standard so far.
     -  Junaid: Can we open a PR on this to have discussion on how to release that.
+
+---
 
 ## September 9, 2021 Notes
 **Attendance**
