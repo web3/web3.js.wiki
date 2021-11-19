@@ -87,7 +87,7 @@
 
 ---
 
-## September 26, 2021 Notes
+## September 28, 2021 Notes
 **Attendance**
 - Wyatt, Junaid, Nazar, Phil
 
