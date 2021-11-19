@@ -1,8 +1,8 @@
 ## October 26, 2021 Notes
-<u>**Updates**</u><br><br>
 **Attendance**
 - Wyatt, Alex, Junaid, Nazar, Phil, Mike
 
+<u>**Updates**</u><br><br>
 **Wyatt**
 - Review PR for [SubscriptionManager and RequestManager (#4478)](https://github.com/ChainSafe/web3.js/pull/4478)
 - Merged into working web3-eth branch
@@ -54,10 +54,10 @@
 ---
 
 ## October 12, 2021 Notes
-<u>**Updates**</u><br><br>
 **Attendance**
 - Wyatt, Alex, Junaid, Nazar, Phil
 
+<u>**Updates**</u><br><br>
 **Wyatt**
 - Eth consensus JSON RPC support complete (#4374)
     - Just need to write tests
@@ -134,7 +134,7 @@
 - Please input your thoughts on Nazar&#39;s discussion about using `Buffer` instead of `Uint8Array` 
 - Please input your thoughts on some inconsistencies among `hexToNumber` and `hexToNumberString` functions.
 
-## September 26, 2021 Notes
+## September 14, 2021 Notes
 **Attendance**
 - Wyatt, Alex, Junaid, Nazar, Phil
 
