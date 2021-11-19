@@ -86,10 +86,10 @@
 - #4447, #4451, #4459 requesting reviews.
 
 ## September 26, 2021 Notes
-<u>**Updates**</u><br><br>
 **Attendance**
 - Wyatt, Junaid, Nazar, Phil
 
+<u>**Updates**</u><br><br>
 **Wyatt**
 - Epics for[EIP-1193](https://github.com/ChainSafe/web3.js/issues/4315) + [http-provider](https://github.com/ChainSafe/web3.js/issues/4312) complete
 - Bunch of PRs to look 
@@ -187,3 +187,41 @@
 <u>*Additional Notes*<u/><br><br> 
 - Wyatt: 4326 issue `baseFeePerGas` RPC returns hex string instead of BN number. This is a breaking change, how do we deal with this? Berlin code has been out for a while and hex string has been the standard so far.
     -  Junaid: Can we open a PR on this to have discussion on how to release that.
+
+## September 9, 2021 Notes
+**Attendance**
+- Junaid, Nazar, Phil
+
+<u>**Updates**</u><br><br>
+**Phil**
+- Was working on Web3 Users feedback survey.
+- Added github discussion for Survey.
+- Got update of web3 grants.
+---
+
+**Nazar**
+- Was doing analysis of [#3891](https://github.com/ChainSafe/web3.js/issues/3891) `Not getting success callback` Issue.
+- Will open PR for Issue [#3891](https://github.com/ChainSafe/web3.js/issues/3891).
+- Spent time on 4.x architecture / design choices.
+- Will review PRs today.
+---
+
+**Junaid**
+- Discovered bug [web3.eth.accounts.signTransaction returning invalid](https://github.com/ChainSafe/web3.js/issues/4292) and was working on its PR.
+- Was working on following PR:
+[Don&#39;t require chainId if common is present](https://github.com/ChainSafe/web3.js/issues/4208) .
+
+- Closed [Legacy gas fee estimation](https://github.com/ChainSafe/web3.js/issues/4249) .
+- Reviewed [Fix unsubscribe and add a test ](https://github.com/ChainSafe/web3.js/pull/4300) .
+- Reviewed [Add clientConfig to WS test](https://github.com/ChainSafe/web3.js/pull/4299) and investigated related issue .
+
+- Onboarding document maintenance.
+- Submitted team review for web3.js team on chainsafe latticehq.
+- Sprint Review, Retro, Planning presentation.
+
+---
+
+<u>*Additional Notes*<u/><br><br> 
+- Discussion on 4.x vision document.
+- Phil: Nazar will review survey.
+- Nazar: Agreed to review / adding questions.
