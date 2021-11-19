@@ -124,14 +124,66 @@
     - #4395 for base provider and base wallet, requested changes base provider shoudnt enforce 1193,
     - #4396 approved - Create web3-utils package structure
     - #4365 approved - web3 report issue github template
-
-
 ---
 
 **Phil**
 - Updated team work processes for responsibilities expected of triaging `Community Issues Management` board.
 - New PM for Web3.js starting Oct 13.
 
-## Additional Notes 
+<u>*Additional Notes*<u/><br><br> 
 - Please input your thoughts on Nazar&#39;s discussion about using `Buffer` instead of `Uint8Array` 
 - Please input your thoughts on some inconsistencies among `hexToNumber` and `hexToNumberString` functions.
+
+## September 26, 2021 Notes
+**Attendance**
+- Wyatt, Alex, Junaid, Nazar, Phil
+
+<u>**Updates**</u><br><br>
+**Junaid**
+- Github Issues (Community engagement is important even if we need to put issues on hold for other priorities, we just need to communicate)
+    - Prioritize, try to reproduce and discuss these issues on the tickets
+    - Phil: Utilise the issuer to list out step by step how to reproduce issues. We do not have the capacity to re-create bugs without full context on our own and do not be afraid to press for more information.
+- 3897: Lots of activity on this, opened on Feb 2. We should respond on this after investigating further. Assigned to Nazar.
+- 4250: Phil responded echoing Wyatt&#39;s statement on prioritising resources elsewhere
+
+---
+
+**Nazar**
+- Prepared presentation on 4.x architecture
+- 3891: Pulling issue taking bandwith from transaction received
+    - Optimized it multiple approaches
+    - If approach decision is made, tests will be created for it 
+- Investigating 3742
+    - Digging further to pinpoint issue for solutions
+- Please ask questions to Nazar about concerns relating to 4.x proposal
+
+---
+
+**Alex**
+- 4070: Webpack 5 support
+    - Added required node modules into web3js
+    - Still getting polyfill issues
+    - Fix webpack 5 errors in web3js then upgrading it and trying to force AngularJS&#39;s webpack config to use a different webjs build that uses node_modules on webpack 5 changes
+- 4244: Working on replicating the bug
+
+---
+
+**Wyatt**
+- 4307: Needs re-review to update changelogs
+- 3947 -&gt; 4298: Tests are passing, reviews required.
+    - Don&#39;t fully understand what&#39;s happening. Nazar will check.
+- 4081: Started doing research on this.
+    -  Gaugeing complexity to see if this is something that should be prioritized 
+- 1.5.3-rc0 is out. No testing has been done yet with it. Wyatt will test today. Aim to release for Thursday.
+    - Junaid: Seconded. Let&#39;s release Thursday.
+
+---
+
+**Phil**
+- Town Hall slides complete
+- Create notifications for issue handling responsibility
+- 4.x Docs will be created on Gitbook
+
+<u>*Additional Notes*<u/><br><br> 
+- Wyatt: 4326 issue `baseFeePerGas` RPC returns hex string instead of BN number. This is a breaking change, how do we deal with this? Berlin code has been out for a while and hex string has been the standard so far.
+    -  Junaid: Can we open a PR on this to have discussion on how to release that.
