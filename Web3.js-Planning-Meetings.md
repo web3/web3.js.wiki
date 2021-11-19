@@ -1,5 +1,8 @@
 ## October 26, 2021 Notes
 <u>**Updates**</u><br><br>
+**Attendance**
+- Wyatt, Junaid, Nazar, Phil, Mike
+
 **Wyatt**
 - Review PR for [SubscriptionManager and RequestManager (#4478)](https://github.com/ChainSafe/web3.js/pull/4478)
 - Merged into working web3-eth branch
