@@ -1,7 +1,7 @@
 ## October 26, 2021 Notes
 <u>**Updates**</u><br><br>
 **Attendance**
-- Wyatt, Junaid, Nazar, Phil, Mike
+- Wyatt, Alex, Junaid, Nazar, Phil, Mike
 
 **Wyatt**
 - Review PR for [SubscriptionManager and RequestManager (#4478)](https://github.com/ChainSafe/web3.js/pull/4478)
@@ -55,6 +55,9 @@
 
 ## October 12, 2021 Notes
 <u>**Updates**</u><br><br>
+**Attendance**
+- Wyatt, Junaid, Nazar, Phil
+
 **Wyatt**
 - Eth consensus JSON RPC support complete (#4374)
     - Just need to write tests
@@ -81,3 +84,8 @@
 
 **Nazar**
 - #4447, #4451, #4459 requesting reviews.
+
+## September, 26, 2021 Notes
+<u>**Updates**</u><br><br>
+**Attendance**
+- Wyatt, Junaid, Nazar, Phil
