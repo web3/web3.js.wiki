@@ -231,3 +231,60 @@
 - Discussion on 4.x vision document.
 - Phil: Nazar will review survey.
 - Nazar: Agreed to review / adding questions.
+
+---
+
+## September 2, 2021 Notes
+**Attendance**
+- Junaid, Nazar, Wyatt
+
+<u>**Updates**</u><br><br>
+**Wyatt**
+- Created dependency graph of packages
+- Working on
+    - HTTP Provider refactor
+    - Logging modules
+        - having config file for defining logging level?
+- Will do web3-eth-tx package after logging package work
+---
+
+**Nazar**
+- Completed PR https://github.com/ChainSafe/web3.js/pull/4284
+    - Now tests are passing
+- will start looking https://github.com/ChainSafe/web3.js/issues/4235
+
+---
+
+**Junaid**
+- Spent most of the time on management tasks.
+
+- Lattice Setup
+    - Wyatt, Alex, Nazar: Now its bi-weekly , earlier it was monthly.
+    - WIP: 
+        - Define objectives and derive list of items from that to discuss in 1:1
+        - Lattice weekly survey for feedback
+- Performance Review: 
+    - Peer reviewers selection For: Alex and Wyatt
+    - Setup of reminder / placeholder
+    - Process discussion with Phil and Marin
+- Nazar Onboarding checklist for TL
+- Web3.js Product Owner and Team lead Sync
+    - 4.x RoadMap and Sprints Alignment init
+        - Phil will create 4.x epics and will add in zenhub roadmap
+    - Github issues board planning: board created , 
+        - Phil WIP: will refine it and will connect with sprint board/workspace
+
+- Reviewed Wyatt PR for &#39;EIP-1559 Fix Issue&#39;
+
+---
+
+<u>*Additional Notes*<u/><br><br> 
+- Wyatt: Options for State management in web3.js for providers
+- Nazar: will explore option of Functional approach for 4.x
+
+- Junaid: We should follow separation of concern and decoupling packages for state management
+- Nazar: we should use Node.js debug instead of web3.js level logging package
+
+All discussed moving Architecture meeting to next week.
+
+---
