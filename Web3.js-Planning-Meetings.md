@@ -56,7 +56,7 @@
 ## October 12, 2021 Notes
 <u>**Updates**</u><br><br>
 **Attendance**
-- Wyatt, Junaid, Nazar, Phil
+- Wyatt, Alex, Junaid, Nazar, Phil
 
 **Wyatt**
 - Eth consensus JSON RPC support complete (#4374)
@@ -85,7 +85,53 @@
 **Nazar**
 - #4447, #4451, #4459 requesting reviews.
 
-## September, 26, 2021 Notes
+## September 26, 2021 Notes
 <u>**Updates**</u><br><br>
 **Attendance**
 - Wyatt, Junaid, Nazar, Phil
+
+**Wyatt**
+- Epics for[EIP-1193](https://github.com/ChainSafe/web3.js/issues/4315) + [http-provider](https://github.com/ChainSafe/web3.js/issues/4312) complete
+- Bunch of PRs to look 
+    - What can we do to rectify the process? 
+- Adding #4300 to 1.6.1 release
+- Created new issue templates. 
+- Releasing `1.6.0`
+- Epics are blocked on web3 core and common. Awaiting finalization of those APIs. 
+
+---
+
+**Nazar**
+- Closed #4341
+- Closed #3742
+    - Could not reproduce directly with geth client
+    - Issue if we use red hat or ganache. But likely issues with the providers
+    - Opened issue in red hat linked to this PR
+- 3 PRs for review
+    - Web3BaseWallet #4395 and Web3BaseProvider #4361 - Please review and merge.
+    - List utils
+- Finishing epics for web3-common.
+- #3897: Will put this aside as 4.x epics take priority
+
+---
+
+**Junaid**
+- Added findings on [UnHandledPromiseRejectionWarning #4392](https://github.com/ChainSafe/web3.js/issues/4392)
+- [Added comments to Problem sending in Type 2 Tx #4364](https://github.com/ChainSafe/web3.js/issues/4364)
+- Closed #4346, #4309, #4177, #4176
+- Reviewed:
+    - #4377 web3-common errors 
+    - #4395 for base provider and base wallet, requested changes base provider shoudnt enforce 1193,
+    - #4396 approved - Create web3-utils package structure
+    - #4365 approved - web3 report issue github template
+
+
+---
+
+**Phil**
+- Updated team work processes for responsibilities expected of triaging `Community Issues Management` board.
+- New PM for Web3.js starting Oct 13.
+
+## Additional Notes 
+- Please input your thoughts on Nazar&#39;s discussion about using `Buffer` instead of `Uint8Array` 
+- Please input your thoughts on some inconsistencies among `hexToNumber` and `hexToNumberString` functions.
