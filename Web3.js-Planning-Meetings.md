@@ -1,3 +1,58 @@
+## November 16, 2021 Notes
+**Attendance**
+- Wyatt, Alex, Junaid, Phil, Mike
+
+***
+
+**Sprint (Nov 2-16) Review**
+- 1.6.1 - Released
+- 4.x
+	- WIP: web3-core, web3-utils, web3-Eth, web3-providers-ws, web3-profider-http, accounts/wallet
+	- Not started: eth-tx
+***
+**Sprint Retro**
+- Went Well
+	- Troubleshoot & Release 1.6.1
+- To Improve
+	- ZenHub: Update Issues, Link issues to Epic, Don't move Epics, Update Estimation
+	- Backlog Grooming: Decompose Epics
+	- Each Sprint: Clearing Review/QA column, Focus on Sprint scope/goals
+***
+**Sprint Planning**
+- Goal
+	- ZenHub Improvements
+		- Clearing out Review/QA Column by end of sprint
+		- Pre-assign all sprint issues
+	- 1.x
+		- 1.7.0
+	- 4.x
+		- ABI, ETH
+- 1.x Issues
+	- 1.6.1
+		- Documentation update #4425
+	- 1.7.0
+		- #4436 Failing gnosis dex tests
+		- #4274 PR: Sorted batch requests
+		- #4232 PR: Updates Transaction and TransactionConfig types
+		- Investigate
+			- #4512: Incorrect value interpreted as null
+			- #4509: Don't autofill gasPrice on transactions 
+			- #4500: Same Nonce issue
+- 4.x rewrite
+	- Continue WIP:
+		- Web3-ABI (#4544)
+		- Web3-Eth (#4483)
+	- Web3-Eth-Transaction (Decompose and work)
+	- Accounts/Wallet
+	- Extended Objective: Decompose, add complexity estimates and start:
+		- Contracts
+		- ENS
+***
+**Additional Notes**
+- Priority needs to be with decomposing Epics
+- Decomposing remaining Epics will allow us to build a Roadmap in ZenHub and provide better delivery estimates
+
+***
 ## October 26, 2021 Notes
 **Attendance**
 - Wyatt, Alex, Junaid, Nazar, Phil, Mike
