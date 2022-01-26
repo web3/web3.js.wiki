@@ -38,5 +38,5 @@
 
 **Additional Notes**
 - Discussed upcoming Chainlink project addition to Web3.js
-        - 1 function call will be added - 'get_price'
+        - 1 function call will be added - `get_price`
 ***
