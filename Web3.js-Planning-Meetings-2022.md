@@ -20,3 +20,23 @@
         - Updating daily standups to have 2 each week (Tue/Thur) scheduled and 3 ascync updates (Mon/Wed/Fri)
 
 ***
+## January 20, 2022 Notes
+**Attendance**
+- Wyatt, Alex, Junaid, Nazar, Mike
+
+***
+
+**Decomposing Meeting**
+- Current Sprint Items Discussed
+	- 4580 - 1.x Bug - eth.Contract objects are never garbagecollected
+	- 4667 - Web3 Validator - ToDos - 5pts
+	- 4509 - Eth Transaction - Don't autofill gasPrice on transactions - Wyatt to add approach on the Discussion thread
+	- 4573 - Web3 Common - eip-155 chainId in Transaction - added 'Investigate' label
+- Eth Personal Epic
+	- 4720 - Web3 Eth Personal - 5pts
+***
+
+**Additional Notes**
+- Discussed upcoming Chainlink project addition to Web3.js
+        - 1 function call will be added - get_price
+***
