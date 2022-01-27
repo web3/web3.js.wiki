@@ -41,7 +41,7 @@
 
 **Sprint Retro (Jan 5-Jan 18)**
 - Discussion on Sprint
-	- What Went Well**
+	- What Went Well<br />
 ![](https://drive.google.com/uc?export=view&id=1qxicO2plaQwcj_XkocY4leagAt-GiyLf)
 	- Things to Improve
 ![](https://drive.google.com/uc?export=view&id=1piJuXPDAVZSMUCYuIxJCWwwU_Y7_JsJA)
