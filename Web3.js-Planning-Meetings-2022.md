@@ -43,9 +43,9 @@
 - Discussion on Sprint
 	- What Went Well<br />
 ![](https://drive.google.com/uc?export=view&id=1qxicO2plaQwcj_XkocY4leagAt-GiyLf)
-	- Things to Improve
+	- Things to Improve<br />
 ![](https://drive.google.com/uc?export=view&id=1piJuXPDAVZSMUCYuIxJCWwwU_Y7_JsJA)
-	- Action Items
+	- Action Items<br />
 ![](https://drive.google.com/uc?export=view&id=1i9ksMkEeGFnLL6mUQ-eRzCvjZcMw3hFb)
 - 1.x
 	- Contracts: Estimated 2
