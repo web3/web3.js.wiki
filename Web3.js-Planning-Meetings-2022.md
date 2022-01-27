@@ -2,8 +2,6 @@
 **Attendance**
 - Wyatt, Alex, Junaid, Nazar, Mike
 
-***
-
 **Backlog Refinement**
 - 1.x
 	- None
@@ -12,7 +10,6 @@
         - ABI: Estimated 1
 	- Reviewed 'Stale' issues for relevance/updates
         - Reviewed Misc. issues for relavance/updates
-***
 
 **Additional Notes**
 - Discussed meeting times to account for timezone changes within the team
