@@ -47,10 +47,12 @@
 ![](https://drive.google.com/uc?export=view&id=1piJuXPDAVZSMUCYuIxJCWwwU_Y7_JsJA)
 	- Action Items<br />
 ![](https://drive.google.com/uc?export=view&id=1i9ksMkEeGFnLL6mUQ-eRzCvjZcMw3hFb)
-- 1.x
-	- Contracts: Estimated 2
-- 4.x
-	- Contracts: Estimated 2
+- 1.x<br />
+![](https://drive.google.com/uc?export=view&id=1-PSd7sqQUxt2EYK8Bz53VZWd0nr75kzT)
+- 4.x<br />
+![](https://drive.google.com/uc?export=view&id=1g6WZhk9jsePrZAiZ-Wy4ecZLx9gjDq8C)
+- Burndown Chart<br />
+![](https://drive.google.com/uc?export=view&id=1YuE8z-IvpE_5i80gchchOPy-o8St-I5g)
 
 **Sprint Planning (Jun 18-Feb 1)**
 - 
