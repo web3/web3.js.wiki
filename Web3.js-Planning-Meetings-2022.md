@@ -41,7 +41,7 @@
 
 **Sprint Retro (Jan 5-Jan 18)**
 - Discussion on what went well, things to improve, action items
-![](https://drive.google.com/drive/u/0/folders/12iPFhoiEQqQnvZ85Iy-AIgcuzmSngwps)
+![](https://repository-images.githubusercontent.com/24655114/c71c5800-6a8c-11e9-9117-8ec357c9f69e)
 
 - 1.x
 	- Contracts: Estimated 2
