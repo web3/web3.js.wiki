@@ -40,9 +40,13 @@
 - Wyatt, Alex, Junaid, Nazar, Mike
 
 **Sprint Retro (Jan 5-Jan 18)**
-- Discussion on what went well, things to improve, action items
-![](https://drive.google.com/uc?export=view&id=1K8Bz9NVGT32GYlVpgILS5QVtDAN1UNOG)
-
+- Discussion on Sprint
+	- What Went Well
+![](https://drive.google.com/uc?export=view&id=1qxicO2plaQwcj_XkocY4leagAt-GiyLf)
+	- Things to Improve
+![](https://drive.google.com/uc?export=view&id=1piJuXPDAVZSMUCYuIxJCWwwU_Y7_JsJA)
+	- Action Items
+![](https://drive.google.com/uc?export=view&id=1i9ksMkEeGFnLL6mUQ-eRzCvjZcMw3hFb)
 - 1.x
 	- Contracts: Estimated 2
 - 4.x
