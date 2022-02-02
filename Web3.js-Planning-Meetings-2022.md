@@ -55,6 +55,12 @@
 ![](https://drive.google.com/uc?export=view&id=1YuE8z-IvpE_5i80gchchOPy-o8St-I5g)
 
 **Sprint Planning (Jun 18-Feb 1)**
-
+	- Discuss & Add Point Estimate<br />
+![](https://drive.google.com/uc?export=view&id=1mEdf9SAQGMuHWbuJJ7nG36p3XKqIlcON)
+	- 1.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1ceZtSXknv_GgcO_ZThju3RsrSKQUQA5J)
+	- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1xeFRpPwr9L95gsE4RvC8jMjhtKZJQRpl)
+![](https://drive.google.com/uc?export=view&id=1VbLF8mOFGvIENWid9Ev4B-cmLMDvIsKJ)
 
 ***
