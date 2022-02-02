@@ -138,3 +138,14 @@
     - Setup a testing brainstorming session
 
 ***
+## Jan5: Sprint Planning
+**Attendance**
+- Wyatt, Alex, Junaid, Nazar, Mike
+
+**Sprint Planning (Jan 5-Jan 18)**
+- 1.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1wnizUvHJa9RSZKJsVHE52ZvKF0i7m-k-)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1GrMskTAz4ZI4PG_v3l080I_9CUAYo0Mo)
+
+***
