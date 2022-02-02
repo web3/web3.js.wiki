@@ -97,3 +97,44 @@
 ![](https://drive.google.com/uc?export=view&id=1VbLF8mOFGvIENWid9Ev4B-cmLMDvIsKJ)
 
 ***
+## Jan11: Backlog Refinement
+**Attendance**
+- Wyatt, Alex, Junaid, Nazar, Mike
+
+**Issues Reviewed**
+- 4680: Create the Web3 class - 4.x
+    - Get feedback from the community if it's used
+    - Check with Truffle and Nomic Labs
+    - Not for 4.x Alpha release
+    - Removed the "Extend" portion - putting in separate issue.
+- 4683: Web3 package - Include provider and batch request 4.x
+    - Removing "Extend" - similar to 4680
+    - Closed it
+    - Done in 4680
+- 4681: Implement Web3 function
+    - Closed it
+- 4682: Web3 package - include tracking of build size 4.x
+    - Tree Shaking - provide functions, can go into each class
+    - Holding off estimating for now
+    - May split it up
+    - Need to validate it runs in a browser
+- 4448: Integrate 'IBAN' formatter with the 'inputAddressFormatter' in 'web3-common'
+    - Took off Web3 Common Epic
+    - Handle in IBAN
+- 4374: Web3.providers-http:ETH2 Style JSON RPC Schema support
+    - Move to Consensus
+    - Not for 4.x Alpha release
+- 4347: Web3 Release Process (CI/CD actions in Github)
+    - May need to create a misc Epic for things like this
+    - Wyatt: Belongs to building items
+    - Make Epic for Building?
+- 4573: eip-155 chainId in Transaction
+    - Linked to Common Epic
+    - Wyatt: chainId comes earlier
+    - Nazar: Specs do not change due to chainId
+- Testing
+    - Wyatt: Don't copy from 1.x
+    - Can use, but some info will need to be removed
+    - Setup a testing brainstorming session
+
+***
