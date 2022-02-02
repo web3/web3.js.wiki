@@ -17,7 +17,7 @@
         - Updating daily standups to have 2 each week (Tue/Thur) scheduled and 3 ascync updates (Mon/Wed/Fri)
 
 ***
-## January 20 - Sprint Retro & Planning
+## Jan. 20 - Sprint Retro & Planning
 **Attendance**
 - Wyatt, Alex, Junaid, Nazar, Mike
 
@@ -35,7 +35,7 @@
         - 1 function call will be added - `get_price`
 
 ***
-## January 18, 2022 Notes
+## Jan. 18, 2022 Notes
 **Attendance**
 - Wyatt, Alex, Junaid, Nazar, Mike
 
