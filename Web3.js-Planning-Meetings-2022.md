@@ -20,13 +20,15 @@
 ![](https://drive.google.com/uc?export=view&id=18jXsPyjHXRCVwKSPEf8jFQk5_QFUzdor)
 
 **Sprint Planning (Feb 1-Feb 15)**
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=1yX7qBgfkIEF_asvcn_6RgPHrVVpkr7gn)
 - Discuss & Add Point Estimate<br />
-![](https://drive.google.com/uc?export=view&id=)
-- 1.x Issues<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=1dzckNdYcEksnH6HDBGRxan0KwEuF_FdK)
 - 4.x Issues<br />
-![](https://drive.google.com/uc?export=view&id=)
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=10J4oNB04giGw58PQMC8DwMqiBAVHG9aZ)
+![](https://drive.google.com/uc?export=view&id=1xyOnx9s3NEKLtxnCRKNt5fV-Bpg8yt4M)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=18hbqHUebCD5Se30HRisBiWP_-nlAqR6O)
 
 ***
 ## Jan25: Backlog Refinement
