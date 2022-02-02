@@ -17,7 +17,7 @@
         - Updating daily standups to have 2 each week (Tue/Thur) scheduled and 3 ascync updates (Mon/Wed/Fri)
 
 ***
-## Jan. 20-Sprint Retro & Planning
+## Jan20: Sprint Retro & Planning
 **Attendance**
 - Wyatt, Alex, Junaid, Nazar, Mike
 
