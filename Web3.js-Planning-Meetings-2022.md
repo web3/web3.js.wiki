@@ -1,4 +1,4 @@
-## January 25, 2022 Notes
+## Jan25: Backlog Refinement
 **Attendance**
 - Wyatt, Alex, Junaid, Nazar, Mike
 
