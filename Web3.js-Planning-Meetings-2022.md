@@ -8,6 +8,29 @@
 ![](https://drive.google.com/uc?export=view&id=1jvGvEWuk4bHwUeeEi2LKyL6W9ta6UbNy)
 
 - Backlog Board Items Reviewed
+    - 4636: 
+    - 4590: 
+    - 4556: 
+    - 4555: 
+    - 4235: 
+    - 4347: 
+    - 3723: 
+    - 4491: 
+    - 4494: 
+    - 4570: 
+    - 4582: 
+    - 4583: 
+    - 4586: 
+    - 4587: 
+    - 4588: 
+    - 4591: 
+    - 4630: 
+    - 4632: 
+    - 4634: 
+    - 4635:
+    - 4637: 
+    - 4639: 
+    - 4685:   
 
 ***
 ## Feb1: Sprint Retro & Planning
