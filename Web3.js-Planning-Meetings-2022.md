@@ -1,3 +1,15 @@
+## Feb8: Backlog Refinement
+**Attendance**
+- Wyatt, Alex, Junaid, Nazar, Mike
+
+**Backlog Refinement**
+- Presentation Items Discussed
+![](https://drive.google.com/uc?export=view&id=1ZBju6l5M8jBa9gTs0v-xp3jIBkswlZzD)
+![](https://drive.google.com/uc?export=view&id=1jvGvEWuk4bHwUeeEi2LKyL6W9ta6UbNy)
+
+- Backlog Board Items Reviewed
+
+***
 ## Feb1: Sprint Retro & Planning
 **Attendance**
 - Wyatt, Alex, Nazar, Mike
