@@ -2,7 +2,7 @@
 **Attendance**
 - Wyatt, Alex, Junaid, Nazar, Mike
 
-**Sprint Retro (Jan 18-Feb 1)**
+**Sprint Retro (Feb 1-Feb 15)**
 - Discussion on Sprint
 	- What Went Well<br />
 ![](https://drive.google.com/uc?export=view&id=1bV_eXcYPhScC7RR5tryeUsW4if6vPMwv)
@@ -17,11 +17,17 @@
 - Burndown Chart<br />
 ![](https://drive.google.com/uc?export=view&id=1tnF9_UfEWMf5s3LLS2sVD3gC6TD8bOy4)
 
-**Sprint Planning (Feb 1-Feb 15)**
+**Sprint Planning (Feb 15-Mar 1)**
 - Sprint Focus<br />
-![](https://drive.google.com/uc?export=view&id=1yX7qBgfkIEF_asvcn_6RgPHrVVpkr7gn)
-- Discuss & Add Point Estimate<br />
-
+![](https://drive.google.com/uc?export=view&id=1gz-YHKQZrt-fgf0-U1QbyFEujrSlZ0p8)
+- To Review<br />
+![](https://drive.google.com/uc?export=view&id=1Z6lu1sCh0yQ_VMxFHa8EjgH0O38Hh5Up)
+- 1.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=19yg162huDMJn2Et2W4MOAVa0OxdQwdGc)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1q-FbpVen0VCtsWt8M0Ivs5cKrGweDNPW)
+- 4.x Issues (cont.)<br />
+![](https://drive.google.com/uc?export=view&id=1mZ_RkjPh-iC6xF1c2iDHaGWeg3b1j0PL)
 
 ***
 ## Feb8: Backlog Refinement
