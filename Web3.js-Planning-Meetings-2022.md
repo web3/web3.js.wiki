@@ -14,26 +14,46 @@
         - Future release, enhancement, Beta release
     - 4556: Improve `formatParam` to not mutate the input
         - Estimate 3, Alpha release
-    - 4555: 
-    - 4235: 
-    - 4347: 
-    - 3723: 
-    - 4491: 
-    - 4494: 
-    - 4570: 
-    - 4582: 
-    - 4583: 
-    - 4586: 
-    - 4587: 
-    - 4588: 
-    - 4591: 
-    - 4630: 
-    - 4632: 
-    - 4634: 
-    - 4635:
-    - 4637: 
-    - 4639: 
-    - 4685:   
+    - 4555: Consistent encoding/decoding of the parameters
+        - Alpha release
+    - 4235: EIP-838 Error Codes
+        - Feature request, Truffle asked to implement previously, Beta release
+    - 4347: Web3 Release Process (CI/CD actions in Github)
+        - Tests to write, dependent on 4.x Alpha tests, Alpha release
+    - 3723: Implement EIP-2831
+        - Feature request, future release
+    - 4491: eth.net
+        - Added to Eth Epic, Alpha release
+    - 4494: 4.x build analysis
+        - Review before Alpha release, Misc Alpha item
+    - 4570: getPastEvents fromBlock and toBlock confusing, allow the use of just 'block'
+        - Future release
+    - 4582: ENS First class citizen
+        - Future release
+    - 4583: Revist error handling when writing `web3-core-logging`
+        - Not knowing a type, need to update to a known type, Alpha release
+    - 4586: ENS Reverse Registrar functions - 4.x
+        - Future release
+    - 4587: ENS Test Registrar functions - 4.x
+        - Future release
+    - 4588: ENS permanent Registrar functions - 4.x
+        - Future release
+    - 4591: Anonymous event logs
+       - Alpha release
+    - 4630: Removing ethereumjs/tx in Accounts package
+       - Discussion for improvement, Wyatt - would like to pass off to EF package for logic
+    - 4632: Replace duplicate Transaction types with generics for `Web3Eth`
+       - Future Release
+    - 4634: Replace `isHexString8Bytes` and `isHexString32Bytes` with generic `isHexStringBytes` method
+        - Need to confirm it was already completed, Alpha release
+    - 4635: Find a better suited library for testing typed code (`web3-eth-abi` and `web3-eth-contract`)
+        - Need to discuss, Nazar has some thoughts, Beta release
+    - 4637: `web3-eth-accounts` test fixtures should utilize `Web3Errors`
+        - Review to see if already completed, Alpha release
+    - 4639: accounts 4.x rewrite - validate keystore
+        - Nazar already created a validator, Alpha release
+    - 4685: Update `web3-eth-contract` to use `web3-eth` methods
+        - Circular dependency talked about earlier, Close duplicate item 4754, Alpha release
 
 ***
 ## Feb1: Sprint Retro & Planning
