@@ -4,8 +4,8 @@
 
 **Backlog Refinement**
 - Presentation Items Discussed
-![](https://drive.google.com/uc?export=view&id=1ZBju6l5M8jBa9gTs0v-xp3jIBkswlZzD)
-![](https://drive.google.com/uc?export=view&id=1jvGvEWuk4bHwUeeEi2LKyL6W9ta6UbNy)
+![](https://drive.google.com/uc?export=view&id=1WtAiHa97Ik3lH7wUlNerWwAF6HxwQ3NM)
+![](https://drive.google.com/uc?export=view&id=17xlAUKvo_rcKXRoBECHjHMmTL09qz-i0)
 
 - Backlog Board Items Reviewed
     - 4636: 
