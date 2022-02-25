@@ -1,3 +1,29 @@
+## Feb15: Sprint Retro & Planning
+**Attendance**
+- Wyatt, Alex, Junaid, Nazar, Mike
+
+**Sprint Retro (Jan 18-Feb 1)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1bV_eXcYPhScC7RR5tryeUsW4if6vPMwv)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1NX_ybvR_09inxywAhi2HeHJMaPUTN7Xx)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=182m2V6WgMPiweS9I7Bae2Z2TVUtxV3cl)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1GjW52vCEl2YGPPEZKLBRr9OvAvCdKkX9)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1_aAQ57la6NhmcXNVoFQKJG9VWU22e9Oe)
+- Burndown Chart<br />
+![](https://drive.google.com/uc?export=view&id=1tnF9_UfEWMf5s3LLS2sVD3gC6TD8bOy4)
+
+**Sprint Planning (Feb 1-Feb 15)**
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=1yX7qBgfkIEF_asvcn_6RgPHrVVpkr7gn)
+- Discuss & Add Point Estimate<br />
+
+
+***
 ## Feb8: Backlog Refinement
 **Attendance**
 - Wyatt, Alex, Junaid, Nazar, Mike
