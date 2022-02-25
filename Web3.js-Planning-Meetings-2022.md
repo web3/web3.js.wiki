@@ -8,9 +8,12 @@
 ![](https://drive.google.com/uc?export=view&id=17xlAUKvo_rcKXRoBECHjHMmTL09qz-i0)
 
 - Backlog Board Items Reviewed
-    - 4636: 
-    - 4590: 
-    - 4556: 
+    - 4636: Link `tsconfig.json` file for `web3-eth-accounts` package to templates
+        - Dependent on external issue, review if external issue exists, Beta release
+    - 4590: web3 ABI encoder
+        - Future release, enhancement, Beta release
+    - 4556: Improve `formatParam` to not mutate the input
+        - Estimate 3, Alpha release
     - 4555: 
     - 4235: 
     - 4347: 
