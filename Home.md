@@ -7,3 +7,4 @@ Web3.js is a collection of libraries which allow you to interact with a local or
 
 **Website:** Coming Soon!<br>
 **Web3.js Zenhub Community Board:** [Web3.js Community Issues Management Board](https://app.zenhub.com/workspaces/web3js-community-issues-management-612fd4e133c88b001205e29a/board?repos=24655114)
+**Discord (ChainSafe > Web3.js):** [Discord Link](https://discord.com/channels/593655374469660673/719602820801888337)
