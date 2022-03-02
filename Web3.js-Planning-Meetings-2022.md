@@ -6,7 +6,7 @@
 **Sprint Retro (Feb 15-Mar 1)**
 - Discussion on Sprint
 	- Things to Improve<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=1OdLf_1D4SViUEYH_H5XqrJ2w55-wdOMN)
 - 1.x Issues - Closed<br />
 ![](https://drive.google.com/uc?export=view&id=1iv6jFzfzJ6xR1_y35OnWg3s9-SaEZ8yi)
 - 4.x Issues - Closed<br />
