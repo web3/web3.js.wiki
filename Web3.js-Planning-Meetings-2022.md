@@ -6,7 +6,7 @@
 **Sprint Retro (Feb 15-Mar 1)**
 - Discussion on Sprint
 	- Things to Improve<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=18EMkWCWay3LHGqDki9Is46O7UZYFE8Ea)
 - 1.x Issues - Closed<br />
 ![](https://drive.google.com/uc?export=view&id=1iv6jFzfzJ6xR1_y35OnWg3s9-SaEZ8yi)
 - 4.x Issues - Closed<br />
@@ -22,18 +22,21 @@
 
 **Sprint Planning (Mar 1-Mar 15)**
 - Sprint Focus<br />
-![](https://drive.google.com/uc?export=view&id=)
-- To Review<br />
-![](https://drive.google.com/uc?export=view&id=)
-- 1.x Issues<br />
-![](https://drive.google.com/uc?export=view&id=)
-- 4.x Issues<br />
-![](https://drive.google.com/uc?export=view&id=)
-- 4.x Issues (cont.)<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=1FCfG6xZLuRMiUQM0yqdvW6XvgZOhINbN)
+- 1.x Items To Review<br />
+![](https://drive.google.com/uc?export=view&id=1Zz3YiR5Zl1Qn--1ZuuDjI2qhPnIv34sg)
+- 4.x Items To Review<br />
+![](https://drive.google.com/uc?export=view&id=167_h5Yh-yQTbZLXt7rdKArTzGwi27w9C)
+- 4.x Issues in Sprint<br />
+![](https://drive.google.com/uc?export=view&id=1hgQ_-L3S_twJefS_nRSPWHBkSeyJQzT7)
+- 4.x Issues in Sprint<br />
+![](https://drive.google.com/uc?export=view&id=1rRK6rg8Fwh7yN3CcYU0zcgjwGWQ4tPLt/)
+- 4.x Issues in Sprint (cont.)<br />
+![](https://drive.google.com/uc?export=view&id=1ncUh41K0555Njn-fHuYArooxf3pnEzKV)
 
 **Additional Notes**
-- <br />
+- Many items will roll over to the next sprint.<br />
+- 4.x Alpha release will be pushed a few sprints due to some additional items being included and some complex items taking longer and breaking down into multiple tasks to work on.<br />
 
 ***
 ## Feb22: Backlog Refinement
