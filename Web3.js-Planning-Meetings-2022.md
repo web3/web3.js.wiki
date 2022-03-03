@@ -37,6 +37,7 @@
 **Additional Notes**
 - Many items will roll over to the next sprint.<br />
 - 4.x Alpha release will be pushed a few sprints due to some additional items being included and some complex items taking longer and breaking down into multiple tasks to work on.<br />
+- The "Review" stage is a reoccurring issue the team continues to discuss.  Looking at a better process to lower the turnaround time.<br />
 
 ***
 ## Feb22: Backlog Refinement
