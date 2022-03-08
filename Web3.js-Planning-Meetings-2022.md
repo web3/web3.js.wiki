@@ -1,6 +1,6 @@
 ## Mar8: Backlog Refinement
 **Attendance**
-- Wyatt, Alex, Junaid, Nikos Mike
+- Wyatt, Alex, Junaid, Nikos, Mike
 
 **Backlog Refinement**
 - New Web3.js Team Members
