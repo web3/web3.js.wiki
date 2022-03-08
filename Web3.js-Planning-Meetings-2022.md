@@ -1,3 +1,18 @@
+## Mar8: Backlog Refinement
+**Attendance**
+- Wyatt, Alex, Junaid, Nikos Mike
+
+**Backlog Refinement**
+- New Web3.js Team Members
+	- Nikos (3/7)<br />
+	- Oleskii (3/10)<br />
+- Presentation Items Discussed
+	- Alpha Testing Plan<br />
+		- Reviewed testing doc with the team and discussed.
+	- 4.x Items to Review<br />
+![](https://drive.google.com/uc?export=view&id=1IL8uQjmH24FjJqbMklI7Doay47ZUqzlQ)
+![](https://drive.google.com/uc?export=view&id=1bttxeR0RirhNvmschCiXkKu5haYnTuB6)
+
 ***
 ## Mar1: Sprint Retro & Planning
 **Attendance**
