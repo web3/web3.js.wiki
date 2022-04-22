@@ -3,7 +3,8 @@
 - Wyatt, Alex, Junaid, Nikos, Mike, Nazar, Oleksii
 
 **Backlog Refinement**
-
+- Presentation Items Discussed
+![](https://drive.google.com/uc?export=view&id=1ygox656Akq6rhbFUUBSdyaL0WSHSnhKi)
 
 ***
 ## Mar15: Sprint Retro & Planning
