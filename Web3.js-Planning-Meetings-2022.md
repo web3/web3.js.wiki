@@ -1,3 +1,31 @@
+## Mar15: Sprint Retro & Planning
+**Attendance**
+- Wyatt, Alex, Junaid, Nazar, Oleksii, Nikos, Mike
+
+**Sprint Retro (Mar 1-Mar 15)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1wFO7MS0-FjSimSTAVFK66-0XrGS0dAy2)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1tPG8NElf7eRkejJQLhulfYyCosjQ1-tM)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=1f-EH0w0Bb6dOLlSmvKnN7YfS35T_ZGBw)
+
+
+- 1.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1iv6jFzfzJ6xR1_y35OnWg3s9-SaEZ8yi)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1NNpFMpx6OHSfFFuPDcQu8da8eShPpKmt)
+- 1.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1EAJFTLK29EMckWXCu7Ndr7HrPYh63eKM)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=176sCc-1_XH5R0kg0fT27yyMy7rlcYT-K)
+- 4.x Issues Open (cont.)<br />
+![](https://drive.google.com/uc?export=view&id=1sXcffmhm-H9BAmbuWp-X7sF0iGu7sfjg)
+- Burndown Chart<br />
+![](https://drive.google.com/uc?export=view&id=1Jre305el4Xjk98MuCan7EgURJjmrS52k)
+
+***
 ## Mar8: Backlog Refinement
 **Attendance**
 - Wyatt, Alex, Junaid, Nikos, Mike
