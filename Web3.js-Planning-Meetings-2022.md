@@ -1,3 +1,45 @@
+## Mar29: Sprint Retro & Planning
+**Attendance**
+- Wyatt, Alex, Junaid, Nazar, Oleksii, Nikos, Mike
+
+**Sprint Retro (Mar 15-Mar 29)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1pebpoUcJKgDePIFhC0Ui7LEHfhWblrji)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1AFG0a2MlYGQQJu6RRtZBuf70-kYxnUxi)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=1mGe8IJt4vH2Bdrw2Xl2Zg7PX5W65OzIB)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=18dxmwY0LeJf8xZleaNukp7mBdn09ZB6f)
+- 4.x Issues - Closed (cont.)<br />
+![](https://drive.google.com/uc?export=view&id=1UT8xLGtVnp8HlPMQyfaJlWRaJRQEHaLq)
+- 1.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=19dKLxUoMVpvbFYhCsbcuvd1vMzEr5p6E)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1P89GE7LGYXU69qha9Rh3etmJfsAT_OSV)
+- 4.x Issues Open (cont.)<br />
+![](https://drive.google.com/uc?export=view&id=1DZF5eJad_z3Cc5Atlew-Ypz921uSfRN6)
+- Burndown Chart<br />
+![](https://drive.google.com/uc?export=view&id=1YlWmVk90EKVRyojPbnTXaTS84pHweOV_)
+
+**Sprint Planning (Mar 29-Apr 12)**
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=1j6ITL1Ny9ncuDvy_zU-ORbCxzrU-lXu5)
+- Issues To Review<br />
+![](https://drive.google.com/uc?export=view&id=1R6PJb-P6oegXGCAdbycf_JBfDLvoqH32)
+- 1.x Issues in Sprint<br />
+![](https://drive.google.com/uc?export=view&id=1j6F4gMt_B58HPUmkAIrK3PiyTBR3vurP)
+- 4.x Issues in Sprint<br />
+![](https://drive.google.com/uc?export=view&id=1FssP1H2LojWAHTDkzsKP0qRPSU4k6nPD)
+- 4.x Issues in Sprint (cont.)<br />
+![](https://drive.google.com/uc?export=view&id=1L6zr4ASKpzLEB2TerVs4YOXvoHqGBWFa)
+
+**Additional Notes**
+- WE ARE 4.x ALPHA TESTING!<br />
+- 1.x community submitted PRs are going unanswered.  The Web3.js team needs a response bore merging<br />
+
+***
 ## Mar22: Backlog Refinement
 **Attendance**
 - Wyatt, Alex, Junaid, Nikos, Mike, Nazar, Oleksii
@@ -5,6 +47,9 @@
 **Backlog Refinement**
 - Presentation Items Discussed
 ![](https://drive.google.com/uc?export=view&id=1ygox656Akq6rhbFUUBSdyaL0WSHSnhKi)
+
+**Additional Notes**
+- The team reviewed 4.x Alpha testing items.  We are getting closer!<br />
 
 ***
 ## Mar15: Sprint Retro & Planning
