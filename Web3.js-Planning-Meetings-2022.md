@@ -1,3 +1,15 @@
+## Apr05: Backlog Refinement
+**Attendance**
+- Wyatt, Alex, Junaid, Nikos, Mike, Nazar, Oleksii
+
+**Backlog Refinement**
+- Presentation Items Discussed
+![](https://drive.google.com/uc?export=view&id=1ygox656Akq6rhbFUUBSdyaL0WSHSnhKi)
+
+**Additional Notes**
+- The team reviewed 4.x Alpha testing items.  We are getting closer!<br />
+
+***
 ## Mar29: Sprint Retro & Planning
 **Attendance**
 - Wyatt, Alex, Junaid, Nazar, Oleksii, Nikos, Mike
