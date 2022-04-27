@@ -1,10 +1,105 @@
-## Apr05: Backlog Refinement
+## Apr26: Sprint Retro & Planning
+**Attendance**
+- Wyatt, Alex, Junaid, Nazar, Oleksii, Nikos, Mike
+
+**Sprint Retro (Apr 12-Apr 26)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=)
+- 1.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=)
+- 1.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=)
+- Burndown Chart<br />
+![](https://drive.google.com/uc?export=view&id=)
+
+**Sprint Planning (Apr 26-May 10)**
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=)
+- 1.x Issues in Sprint<br />
+![](https://drive.google.com/uc?export=view&id=)
+- 4.x Issues in Sprint<br />
+![](https://drive.google.com/uc?export=view&id=)
+
+**Additional Notes**
+-<br />
+-<br />
+
+***
+## Apr19: Backlog Refinement
 **Attendance**
 - Wyatt, Alex, Junaid, Nikos, Mike, Nazar, Oleksii
 
 **Backlog Refinement**
 - Presentation Items Discussed
-![](https://drive.google.com/uc?export=view&id=1ygox656Akq6rhbFUUBSdyaL0WSHSnhKi)
+![](https://drive.google.com/uc?export=view&id=1WkI_P142ygvuN0KGTJMYpxJJ8ip71HlS)
+
+- 4.x Release Plan Discussed
+![](https://drive.google.com/uc?export=view&id=19mGhX3QYSxh-IomjAaQhCt36JwHFBnXl)
+![](https://drive.google.com/uc?export=view&id=1tJ7-MJUsJ-W3UM6e7J04ECqJaGzntgpS)
+![](https://drive.google.com/uc?export=view&id=1y-n5X2Zt3lEoJ6cvDW296BoOW3Crtb6x)
+![](https://drive.google.com/uc?export=view&id=1splafI1gq1H62P4w81IRJV419NB08_-S)
+![](https://drive.google.com/uc?export=view&id=1WzSCTTqyq8VLQZWWPk3gBHkvE152kF9z)
+
+- 4.x Alpha Documentation Discussed
+![](https://drive.google.com/uc?export=view&id=1x8jcjGe0yaRKItvb-DdzqbBY2Yp0mkN8)
+
+**Additional Notes**
+- The team reviewed the 4.x release plan (Alpha, Bravo, RC, 4.0.0).<br />
+- 4.x Alpha Documentation topics discussed. Priority items labeled meaning they are must haves.<br />
+
+***
+## Apr12: Sprint Retro & Planning
+**Attendance**
+- Wyatt, Alex, Junaid, Nazar, Oleksii, Nikos, Mike
+
+**Sprint Retro (Mar 29-Apr 12)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1YTu9YJZvxo8GpV1C5-SG0kMlfFL7Pr-D)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1Yq_pseTKReGjAGtjZ6PHElCQsrBitO9X)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=1uB98LU8NjbOzK74Pdb3oooZVYTkPbrXb)
+- 1.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1iqhF5IF1aOvD2WhyPkGMlc9AC6QfWuT7)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1R2ikS3Cz6I7IRtiP_diFKBcDGQwoS5XF)
+- 1.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1oL6QXcFdTx6X8HHsi5o-jf6xvuDShejl)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1mu8lsvf-_CYt8-znkYgXEIQFqetayE85)
+- Burndown Chart<br />
+![](https://drive.google.com/uc?export=view&id=1TBLDBA76p6X6dIqu59HbRKCXJ-zPQkU4)
+
+**Sprint Planning (Mar 29-Apr 12)**
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=13UCmPHjMQkEaHdIRDAnlQS9G_X9VDtcv)
+- 1.x Issues in Sprint<br />
+![](https://drive.google.com/uc?export=view&id=1m3gBOKOS6hXlSRwn21iInAVFQUZivEbu)
+- 4.x Issues in Sprint<br />
+![](https://drive.google.com/uc?export=view&id=1mxG0J5690N9rhxJBZ2_v9aDMuBVDkHbt)
+
+**Additional Notes**
+-We overloaded the last sprint and didn't make the progress as expected.<br />
+-Heavy into 4.x Alpha testing this sprint.<br />
+
+***
+## Apr5: Backlog Refinement
+**Attendance**
+- Wyatt, Alex, Junaid, Nikos, Mike, Nazar, Oleksii
+
+**Backlog Refinement**
+- Presentation Items Discussed
+![](https://drive.google.com/uc?export=view&id=1qexUQVIJQ_b181vm9oDwv95LZ9nIIY8e)
 
 **Additional Notes**
 - The team reviewed 4.x Alpha testing items.  We are getting closer!<br />
