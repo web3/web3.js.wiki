@@ -5,33 +5,33 @@
 **Sprint Retro (Apr 12-Apr 26)**
 - Discussion on Sprint
 	- What Went Well<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=19XFacY15IJMzOxWFbS5XaOHZSHO9W00O)
 	- Things to Improve<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=1pRwqdpIrPFlD_xbkQdezE9wd8Krgbyzc)
 	- Action Items<br />
-![](https://drive.google.com/uc?export=view&id=)
-- 1.x Issues - Closed<br />
-![](https://drive.google.com/uc?export=view&id=)
+-None<br />
 - 4.x Issues - Closed<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=1ed37EKo9uUIK2PzlCE6eYtYNKakQlZ6p)
 - 1.x Issues Open<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=1qhWBnXSH1NhkkpEs00wcIQc1RRRpu_9I)
 - 4.x Issues Open<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=1EplW1yPFtg17M_LKZTBGq91mPYoOP6Q4)
 - Burndown Chart<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=1au5E9UgeWo-CNv37RniE3GFW9y8qmBno)
 
 **Sprint Planning (Apr 26-May 10)**
 - Sprint Focus<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=176vQxJiwtSqAWc-M02v8kA1bCq5TigUl)
 - 1.x Issues in Sprint<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=1HCi0mpbOKGMvPqdYlxrEDl1NLtxBodgX)
 - 4.x Issues in Sprint<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=1FUvmmhcw0NdkaEQJyyaLfngpdA0EsBPa)
+- 4.x Issues in Sprint (cont.)<br />
+![](https://drive.google.com/uc?export=view&id=15dL167xJ5CaKB-FLo90IYvBAjTCmxx_k)
 
 **Additional Notes**
--<br />
--<br />
+-Testing is a slow grind, but we are making progress.<br />
+-We are rolling over all tasks from the last sprint into the new one and only adding 1 new one.<br />
 
 ***
 ## Apr19: Backlog Refinement
@@ -39,17 +39,17 @@
 - Wyatt, Alex, Junaid, Nikos, Mike, Nazar, Oleksii
 
 **Backlog Refinement**
-- Presentation Items Discussed
+- Presentation Items Discussed<br />
 ![](https://drive.google.com/uc?export=view&id=1WkI_P142ygvuN0KGTJMYpxJJ8ip71HlS)
 
-- 4.x Release Plan Discussed
+- 4.x Release Plan Discussed<br />
 ![](https://drive.google.com/uc?export=view&id=19mGhX3QYSxh-IomjAaQhCt36JwHFBnXl)
 ![](https://drive.google.com/uc?export=view&id=1tJ7-MJUsJ-W3UM6e7J04ECqJaGzntgpS)
 ![](https://drive.google.com/uc?export=view&id=1y-n5X2Zt3lEoJ6cvDW296BoOW3Crtb6x)
 ![](https://drive.google.com/uc?export=view&id=1splafI1gq1H62P4w81IRJV419NB08_-S)
 ![](https://drive.google.com/uc?export=view&id=1WzSCTTqyq8VLQZWWPk3gBHkvE152kF9z)
 
-- 4.x Alpha Documentation Discussed
+- 4.x Alpha Documentation Discussed<br />
 ![](https://drive.google.com/uc?export=view&id=1x8jcjGe0yaRKItvb-DdzqbBY2Yp0mkN8)
 
 **Additional Notes**
