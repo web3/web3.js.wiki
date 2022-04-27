@@ -29,7 +29,7 @@
 - 4.x Issues in Sprint (cont.)<br />
 ![](https://drive.google.com/uc?export=view&id=15dL167xJ5CaKB-FLo90IYvBAjTCmxx_k)
 
-**Additional Notes**
+**Additional Notes**<br />
 -Testing is a slow grind, but we are making progress.<br />
 -We are rolling over all tasks from the last sprint into the new one and only adding 1 new one.<br />
 
