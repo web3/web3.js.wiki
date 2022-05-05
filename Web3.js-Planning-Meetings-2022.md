@@ -1,3 +1,16 @@
+## May04: Backlog Refinement
+**Attendance**
+- Wyatt, Alex, Junaid, Nikos, Mike, Nazar, Oleksii
+
+**Backlog Refinement**
+- Presentation Items Discussed<br />
+![](https://drive.google.com/uc?export=view&id=1xChRi7D_ro370yt0i8DyFB1HXha8_jxw)
+
+**Additional Notes**
+- The team also discussed "Communication" in our meeting and ways to improve it.  Major topics on communication we discussed were Async update, discussing with the team when major changes are being made, and creating a draft PR for discussions.<br />
+- 4.x Alpha testing is going great and scheduled to be completed after the next sprint.<br />
+
+***
 ## Apr26: Sprint Retro & Planning
 **Attendance**
 - Wyatt, Alex, Junaid, Nazar, Oleksii, Nikos, Mike
