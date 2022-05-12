@@ -1,3 +1,46 @@
+## May10: Sprint Retro & Planning
+**Attendance**
+- Wyatt, Alex, Junaid, Nazar, Oleksii, Nikos, Mike
+
+**Sprint Retro (Apr 26-May 10)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1uTW_iQJXVSRiBPEmn6hPJ41j5ncdu_Fm)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1Eii0GJ7EcMW_pO5sINFK_BqWwYYxv1-m)
+	- Action Items<br />
+-None<br />
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=18m55kyxGhEZPcNu_ibBI--tEkO-BqyNw)
+- 1.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1jZghQS0b1scYvQnec2C7Ko1b0JgfEZad)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1RqtuLTarb_1RyIo9sMX6lhvDykn85DY4)
+- Burndown Chart<br />
+![](https://drive.google.com/uc?export=view&id=1Ve3QQOJ5PLalSkYDDPuHrMPYUnq9WqPm)
+
+**Additional Notes**<br />
+- 6 tasks were in the Review stage, so the heavy lifting is already done with those.  Only 4 coding tasks will be pushed into the next sprint.<br />
+- 4675 (1.x) issue will be moved back into the backlog due to no response from the community member.  It's not a critical issue, but the Web3.js team will complete it after the 4.x Alpha release.<br />
+
+
+**Sprint Planning (May 10-May 24)**
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=1T2wBOdcWoZL9bVVqh--c_zT9gHmlO-jT)
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=15UpiKUoN3LLBTa2bFie6YuE3R63SiNIc)
+- 1.x Issues in Sprint<br />
+![](https://drive.google.com/uc?export=view&id=1oGNEkmXFB5J3C222TmX8EH7Ibpd8o8P4)
+- 4.x Issues in Sprint<br />
+![](https://drive.google.com/uc?export=view&id=1HCMR2wxQxk6Xb4HdAF-cSq5egc9VRaux)
+- 4.x Issues in Sprint (cont.)<br />
+![](https://drive.google.com/uc?export=view&id=1RK1jdWpmmDtdhzDUB65r2UBn3JGiMegO)
+
+**Additional Notes**<br />
+- The team discussed Documentation procedures.  We are looking to start some documentation for 4.x Alpha later in this sprint or the next one.<br />
+- We are looking to wrap up the final 4.x Alpha items!!!<br />
+
+***
 ## May04: Backlog Refinement
 **Attendance**
 - Wyatt, Alex, Junaid, Nikos, Mike, Nazar, Oleksii
