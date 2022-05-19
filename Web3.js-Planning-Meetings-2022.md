@@ -1,3 +1,16 @@
+## May17: Backlog Refinement
+**Attendance**
+- Wyatt, Alex, Junaid, Nikos, Mike, Nazar, Oleksii
+
+**Backlog Refinement**
+- Presentation Items Discussed<br />
+![](https://drive.google.com/uc?export=view&id=1nCDbVcD6ZFIPdKNhVDIk-7sobLCWuZFq)
+
+**Additional Notes**
+- The team discussed documentation tools to use with the 4.x rewrite.  It looks like Docusaurus and TSDoc will be used, but things can change, so stay tuned.<br />
+
+
+***
 ## May10: Sprint Retro & Planning
 **Attendance**
 - Wyatt, Alex, Junaid, Nazar, Oleksii, Nikos, Mike
