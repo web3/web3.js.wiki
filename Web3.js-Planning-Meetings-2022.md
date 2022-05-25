@@ -1,3 +1,37 @@
+## May24: Sprint Retro & Planning
+**Attendance**
+- Wyatt, Alex, Junaid, Nazar, Oleksii, Nikos, Mike
+
+**Sprint Retro (May 10-May 24)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1uFIQ6ZqrsWQi7rlCsVRH9PrVh1M9xd-c)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1ZeKwxyaLWTqQYgOUHTKZ2hCRnaXN3qze)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=1t03TgO5k4TcR3MAYqQ-TDIcWRsQEDEnE)
+- 1.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1-etoJg94NS4gcD4GlskVRlpDqcjYJ3rQ)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1AlUEIB8QD3IYq_tE1eQHgK92ki6V_kp9)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1FJ2btGIIcoHenKuTktypqWi4DvjE4ZYb)
+- Burndown Chart<br />
+![](https://drive.google.com/uc?export=view&id=1nbFhnTpeG0ylHpEOi36WX2ZSkXxXek1s)
+
+
+**Sprint Planning (May 24-Jun 7)**
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=1F7_JHRPACHhJmIdZCZq9SmVrlqoA2cS3)
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1dbV0VVoLzkzwzfqG3dNxlh8pfn5cE5Dm)
+- 4.x Issues in Sprint<br />
+![](https://drive.google.com/uc?export=view&id=1ZeZlBzprTZQOEZabXVlQmT5YnYLVxibS)
+
+**Additional Notes**<br />
+- The team also discussed the 4.x Alpha documentation.  Within this sprint we plan to create some documentation needed for Alpha testing.   One important item will be a 1.x to 4.x Migration guide.<br />
+
+***
 ## May17: Backlog Refinement
 **Attendance**
 - Wyatt, Alex, Junaid, Nikos, Mike, Nazar, Oleksii
