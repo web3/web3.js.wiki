@@ -1,3 +1,15 @@
+## May31: Backlog Refinement
+**Attendance**
+- Wyatt, Junaid, Nikos, Mike, Nazar
+
+**Backlog Refinement**
+- Presentation Items Discussed<br />
+![](https://drive.google.com/uc?export=view&id=1H06WucrS6aZcajy3e6cmTeOBE2xsyMPl)
+
+**Additional Notes**
+- The team also discussed 4.x Alpha documentation a lot. Our biggest focus will be on a 1.x to 4.x Migration guide.  It will also contain any breaking changes.<br />
+
+***
 ## May24: Sprint Retro & Planning
 **Attendance**
 - Wyatt, Alex, Junaid, Nazar, Oleksii, Nikos, Mike
