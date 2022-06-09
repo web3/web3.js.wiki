@@ -1,3 +1,37 @@
+## Jun7: Sprint Retro & Planning
+**Attendance**
+- Wyatt, Alex, Junaid, Nazar, Oleksii, Nikos, Mike
+
+**Sprint Retro (May 10-Jun 7)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1_LY6zdW5jnSo62S48Cwfgy3AW9LPBpno)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1yiM8a-ojAvr47aRr62NhbTvYJm014vul)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1i13evxuaVpWiCMgOHZuNkxd7ua0hvGE9)
+- 1.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1fCbVXe4iYvuh3bxq-pz0Rq3ZcPP1ZnWT)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1M6ULR_YLkHhcByD1P5wW3rBUFTajg_Xu)
+- Burndown Chart<br />
+![](https://drive.google.com/uc?export=view&id=1NTRQrEBGyX8GJJlZWq39EgGTDpFGlrHL)
+
+
+**Sprint Planning (Jun 7-Jun 21)**
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=11peI-QypBwqGVBeudfig84b7_ppVaaOq)
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1OS3_IWRcTe2jKy0e6Bz0h7pc7aZ-8dAW)
+- 1.x Issues in Sprint<br />
+![](https://drive.google.com/uc?export=view&id=1DSJAF7nYtsIUvEIgG2YayO4CTcSxcBsm)
+- 4.x Issues in Sprint<br />
+![](https://drive.google.com/uc?export=view&id=1hBwFdN0Y9iMvglNMAs_vfWCtde5DkUhq)
+
+**Additional Notes**<br />
+- The main focus in the new sprint will be the 4.x Alpha Documentation.<br />
+
+***
 ## May31: Backlog Refinement
 **Attendance**
 - Wyatt, Junaid, Nikos, Mike, Nazar
