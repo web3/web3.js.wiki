@@ -1,3 +1,41 @@
+## Jun7: Sprint Retro & Planning
+**Attendance**
+- Alex, Junaid, Nazar, Nikos, Mike
+
+**Sprint Retro (Jun 7-Jun 21)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1_mgbUrDJ0BUNnLaybb_9_26JMjFamDWz)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1FGAUC0pzPp4X4p0Voy5ksKlk415b2HHR)
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1QNqqLdoQv552lwUrIC_aBs83Bum2YbbB)
+- 1.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1ajZ_HkY-bLQ_68wj7sN3mj1ImTrQLPIB)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1nFfgZ2t6H73fBja2eJIMGNJ4igqlj160)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1ikCMrS6sMwVkcm4bK45QfvRbgyYVpqGv)
+- 4.x Issues Open (cont..)<br />
+![](https://drive.google.com/uc?export=view&id=12s_F-BPJOv1-rTS7E6DGKqt6OoHzUSoi)
+- Burndown Chart<br />
+![](https://drive.google.com/uc?export=view&id=1yFa8ZYm9xuiP0eQb9bg-3hw-_ybd6ZrB)
+
+
+**Sprint Planning (Jun 21-Jul 5)**
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=)
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=)
+- 1.x Issues in Sprint<br />
+![](https://drive.google.com/uc?export=view&id=)
+- 4.x Issues in Sprint<br />
+![](https://drive.google.com/uc?export=view&id=)
+
+**Additional Notes**<br />
+- <br />
+
+***
 ## Jun16: Backlog Refinement
 **Attendance**
 - Wyatt, Junaid, Nikos, Nazar, Alex, Oleksii
