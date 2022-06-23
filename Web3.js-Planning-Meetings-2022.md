@@ -1,3 +1,14 @@
+## Jun16: Backlog Refinement
+**Attendance**
+- Wyatt, Junaid, Nikos, Nazar, Alex, Oleksii
+
+**Backlog Refinement**
+- Presentation Items Discussed<br />
+![](https://drive.google.com/uc?export=view&id=1yUiNV5dMruaFKAsm7Bhu3-Kj-939qQ2-)
+![](https://drive.google.com/uc?export=view&id=12QyBOO4nHOTXswz-MLCTgtHTfGAH7IDC)
+![](https://drive.google.com/uc?export=view&id=1ulPHxPDlVlhAkGt090K5LD8lP-AMaxOv)
+
+***
 ## Jun7: Sprint Retro & Planning
 **Attendance**
 - Wyatt, Alex, Junaid, Nazar, Oleksii, Nikos, Mike
