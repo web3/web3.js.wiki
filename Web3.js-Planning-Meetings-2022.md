@@ -1,4 +1,4 @@
-## Jun7: Sprint Retro & Planning
+## Jun21: Sprint Retro & Planning
 **Attendance**
 - Alex, Junaid, Nazar, Nikos, Mike
 
@@ -24,16 +24,17 @@
 
 **Sprint Planning (Jun 21-Jul 5)**
 - Sprint Focus<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=1acyrujNx2Yi_WgbPV5j9asTDOIZ22zbV)
 - Discussion Topics<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=1aRVPMq5MYnr8yzTBf5KnN-v4TY5xyRBJ)
 - 1.x Issues in Sprint<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=10VI-7YUyomEZnoqlQBFF0ybTlmRmAfOt)
 - 4.x Issues in Sprint<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=1UujIPUn9z710UASnHl0ymSwG0_VkDwK1)
 
 **Additional Notes**<br />
-- <br />
+- The team is learning a lot while documenting the 4.x Alpha release items.  It's been a slow process, but making good progress.<br />
+- During documenting breaking changes, the team used the Truffle project to convert to the 4.x Typescript rewrite.  We were pleasantly surprised things went smoother than expected.  There were a few discussion points within the team to determine how to handle some situations with the conversion.<br />
 
 ***
 ## Jun16: Backlog Refinement
