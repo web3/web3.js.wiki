@@ -1,3 +1,47 @@
+## Jul05: Sprint Retro & Planning
+**Attendance**
+- Alex, Junaid, Nazar, Wyatt, Nikos, Mike, Oleksii, Muhammad
+
+**Sprint Retro (Jun 21-Jul 5)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1KDbkOnjYD5YCfG1gtDZ6q-JtzTkX_9Lh)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1jMLQv144Rz8hcpsFEFoYUx9gP4nibQqi)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=16lw6ZKm4xDLwYtMdtKbSanfCqy_KaRww)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=12A5kbpw7TpSmeVjUCk_4OqNqAqSxDdSi)
+- 1.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1kwQDQdkP4iGTLFPkcRV5KO-lPiIBbLSz)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1tyb560ayH8tlJC4AhrFYg6iU59ccEeOK)
+- 4.x Issues Open (cont..)<br />
+![](https://drive.google.com/uc?export=view&id=1SgPHeL3Ajl3gHZAkJCnM0R2giL5m3gre)
+- Burndown Chart<br />
+![](https://drive.google.com/uc?export=view&id=1vqApmeM1-S8rxJ-Y6RoP722H4fNA5lh_)
+
+
+**Sprint Planning (Jul 5-Jul 19)**
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=19ZUpEXUm7Mm-R1keTOeSD2mFW_UHdpWW)
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1IlxMwYnC9BHV2s2LqOLZ4mTBxXZ9w5Oj)
+- 1.x Issues in Sprint<br />
+![](https://drive.google.com/uc?export=view&id=1J414teBpZnyegDU3gLqRiSBzOJtGZkzE)
+- 4.x Issues in Sprint<br />
+![](https://drive.google.com/uc?export=view&id=1_Ei34i6CMzptMqG_mbZ3n6BD91dTbNSU)
+- 4.x Issues in Sprint<br />
+![](https://drive.google.com/uc?export=view&id=1IdQ54fRC6TkJFidOOwAEjEP1sTqQJhw8)
+- 4.x Alpha Items Remaining<br />
+![](https://drive.google.com/uc?export=view&id=1ujF0jQWF97v4oDImUoDhl34eArqSPltp)
+
+**Additional Notes**<br />
+- Muhammad joined the Web3.js team!!! Welcome to the team!<br />
+- Nazar is now splitting his time with the Lodestar project 50/50.<br />
+- The 4.x Alpha release is coming soon!<br />
+
+***
 ## Jun28: Backlog Refinement
 **Attendance**
 - Junaid, Nikos, Nazar, Alex, Oleksii, Mike
