@@ -1,3 +1,44 @@
+## Jul05: Sprint Retro & Planning
+**Attendance**
+- Alex, Junaid, Nazar, Wyatt, Nikos, Mike, Oleksii, Muhammad
+
+**Sprint Retro (Jul 5-Jul 19)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=16LqLRS032negxIk9ydc09XEYvlNeLB1O)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=19itfvkpp9R2zVH9dAzPSKT-5qVFTqcwD)
+- 1.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1_Lo55ezO5De3XBIBBT-N3jXJN7Mg9IR_)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1jXf0mKJNTHv0CwflsI85KEhgwar02ojB/)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1lDtR5hrGyFS_F-vmDGXbfsysiTXiTL0F)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=18EnLBXWTnjevFszakVnxXwtLX_5v_OAa)
+- Burndown Chart<br />
+![](https://drive.google.com/uc?export=view&id=1At5hsCjdpCHubELgvOu7BPlwuTkq9huz)
+
+**Additional Notes**<br />
+- The team rocked it this sprint!  The velocity was 34 pts and everyone requested more tasks during the sprint.<br />
+
+**Sprint Planning (Jul 19-Aug 2)**
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=1PJEFPDm4WyBw4CY2OsS9NUF3tRIY-3we)
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1tKJO8QceOIl4mVfA0i8NgC079L63JEOA)
+- 1.x Issues in Sprint<br />
+![](https://drive.google.com/uc?export=view&id=1zK5p9NVd5RHXQ5IQDry_5uOVH_OcPaTf)
+- 4.x Issues in Sprint<br />
+![](https://drive.google.com/uc?export=view&id=1p9iqTSfyV56vV-L8uu1Djt6inApyiBh6)
+- 4.x Issues in Sprint<br />
+![](https://drive.google.com/uc?export=view&id=1wL51gGKnsEoIxFd1MzwhG1Cj3eQILzb1)
+
+
+**Additional Notes**<br />
+- Last sprint before the 4.x Alpha release!  Exciting times ahead for Web3.js!<br />
+- The team will start working on some 4.x Beta items in the new sprint.<br />
+
 ## Jul13: Backlog Refinement
 **Attendance**
 - Junaid, Nikos, Nazar, Alex, Oleksii, Muhammad, Mike
