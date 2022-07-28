@@ -1,4 +1,13 @@
-## Jul05: Sprint Retro & Planning
+## Jul27: Backlog Refinement
+**Attendance**
+- Junaid, Nikos, Nazar, Alex, Oleksii, Muhammad, Wyatt, Mike
+
+**Backlog Refinement**
+- Presentation Items Discussed<br />
+![](https://drive.google.com/uc?export=view&id=16gngJbiemiGM3M6WlRCZarHVpZ4g7Sum)
+
+***
+## Jul19: Sprint Retro & Planning
 **Attendance**
 - Alex, Junaid, Nazar, Wyatt, Nikos, Mike, Oleksii, Muhammad
 
@@ -51,7 +60,7 @@
 **Additional Notes**<br />
 - The team discussed the upcoming 4.x Alpha release and upcoming Web3.js & team updates.<br />
 ***
-## Jul05: Sprint Retro & Planning
+## Jul5: Sprint Retro & Planning
 **Attendance**
 - Alex, Junaid, Nazar, Wyatt, Nikos, Mike, Oleksii, Muhammad
 
