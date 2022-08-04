@@ -30,6 +30,7 @@
 **Additional Notes**<br />
 - 4.x Alpha release scheduled for this sprint!<br />
 
+***
 ## Jul27: Backlog Refinement
 **Attendance**
 - Junaid, Nikos, Nazar, Alex, Oleksii, Muhammad, Wyatt, Mike
