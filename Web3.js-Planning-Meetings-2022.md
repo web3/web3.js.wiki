@@ -1,3 +1,17 @@
+## Aug11: Backlog Refinement
+**Attendance**
+- Junaid, Nazar, Oleksii, Muhammad, Wyatt, Mike
+
+**Backlog Refinement**
+- Presentation Items Discussed<br />
+![](https://drive.google.com/uc?export=view&id=17_iqdeyiuNOpC-3qSHKdATGqedDLR7XG)
+
+**Additional Notes**<br />
+- Discussed an issue with IPC Provider and it was blocked for the 4.x Alpha release.  Will work on fixing that before the release.<br />
+- A few other minor issues reported to fix before the 4.x Alpha release.<br />
+- New 4.x Alpha release estimate is next week.  The team is dedicated to make it happen!<br />
+
+***
 ## Jul19: Sprint Retro & Planning
 **Attendance**
 - Alex, Junaid, Nazar, Wyatt, Mike, Oleksii, Muhammad
