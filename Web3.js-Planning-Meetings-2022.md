@@ -1,3 +1,39 @@
+## Jul19: Sprint Retro & Planning
+**Attendance**
+- Alex, Junaid, Wyatt, Mike, Muhammad, Nikos
+
+**Sprint Retro (Aug 2-Aug 16)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=17MDzp1Y3_0RGyt8BIC17h50VdOLXtSM5)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1_qfbiOCJVO90Bb6zudXILjaIIB6_-9CE)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=1YlBk0ufmQ1zRYdhuWHp_96f2CY1VEf0s)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1g595HFtI6hoyduQihUS2S6rjN4aWYnbq)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1dfA1R3JQ70UyGcthMmHovpTD2-m3mvQF)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1w02ZKIpGuzIHvGUVHKmcoizuZXoz6rfb)
+- Burndown Chart<br />
+![](https://drive.google.com/uc?export=view&id=1oT8On3Jv_kS0ISpDmyAVdly9yr56Bs1G)
+
+**Sprint Planning (Aug 16-Aug 30)**
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=1HBF-eVEPuoXLw0NPdkzJRVdq8fhIRRfg)
+- 1.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1uSzJhmgewbiZMqlsFBc2RwrO64mOb4Ba)
+- 1.x PRs from Community<br />
+![](https://drive.google.com/uc?export=view&id=10qDbFq7JGVbWn1ZHBW8LIjc-v6jws_NZ)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1w_uFTdQEN9xBc00ysU0Kneg4hmL9ssWr)
+
+**Additional Notes**<br />
+- The 4.x Alpha release is planned for next week.  The last couple testing tasks has taken longer to work through than expected.<br />
+- Nazar has moved over to the Lodestar project.   Thanks for all your contributions! <br />
+
+***
 ## Aug11: Backlog Refinement
 **Attendance**
 - Junaid, Nazar, Oleksii, Muhammad, Wyatt, Mike
