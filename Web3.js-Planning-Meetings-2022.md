@@ -1,4 +1,44 @@
-## Jul19: Sprint Retro & Planning
+## Aug30: Sprint Retro & Planning
+**Attendance**
+- Alex, Junaid, Wyatt, Mike, Muhammad, Nikos, Oleksii
+
+**Sprint Retro (Aug 16-Aug 30)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=18etoLOPSSJZarhlDi8wWnKf8cYjB3hkI)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1QlWKvVFVxPNMnDA0s2A-sfcZAIKozWVy)
+- 1.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1QUo7h0zzmOojVBeMZITFbNqoPQdy1uJj)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=15CR2GFB-fM0AIQYDbKE8rIakKK-Lz2Ab)
+- 1.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=13wUetloGlz5_bwvPSGnRKVxQS3aprBrg)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1xthSrG8tQAUG79tBpYvBSIrFRhY4HH_q)
+- Burndown Chart<br />
+![](https://drive.google.com/uc?export=view&id=1Q48iuB1JVrLoXlvUXfpQAaZRwI2fvv-u)
+
+- 4.x Alpha was released last sprint!  Time to get started on the 4.x Beta release!<br />
+
+**Sprint Planning (Aug 30-Sep 13)**
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=1BRjRkBF_VUAGb6phMe4GwZ-rmisQgcMW)
+- 1.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1TrEc5b7XCBPyUdSPFNM-37tt2nGZJaMa)
+- 1.x PRs from Community<br />
+![](https://drive.google.com/uc?export=view&id=1bxWXtB-nH3dstIwdxJ_YyTHhLB2q5eq1)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1z4m7ZKUEE_7QlP9zVbMxUWpf9WAZ3-1G)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1dinC1KUPV3_X5tOl2mnFDlpP4g8LFzWW)
+
+**Additional Notes**<br />
+- 4.x Beta items will now be filling up the sprints.  Adding new features along the way.<br />
+- Need to finish up the community PRs and get ready for the 1.7.6 release.<br />
+
+***
+## Aug16: Sprint Retro & Planning
 **Attendance**
 - Alex, Junaid, Wyatt, Mike, Muhammad, Nikos
 
@@ -48,7 +88,7 @@
 - New 4.x Alpha release estimate is next week.  The team is dedicated to make it happen!<br />
 
 ***
-## Jul19: Sprint Retro & Planning
+## Aug2: Sprint Retro & Planning
 **Attendance**
 - Alex, Junaid, Nazar, Wyatt, Mike, Oleksii, Muhammad
 
