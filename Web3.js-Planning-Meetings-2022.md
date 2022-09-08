@@ -1,3 +1,15 @@
+## Sep6: Backlog Refinement
+**Attendance**
+- Junaid, Oleksii, Muhammad, Wyatt, Mike, Nikos
+
+**Backlog Refinement**
+- Presentation Items Discussed<br />
+![](https://drive.google.com/uc?export=view&id=10FgRyH0lSlTYapyXPTXoUHmUMJsIqa7I)
+
+**Additional Notes**<br />
+- The next 4.x release was scheduled to be a Beta release, but it will now be an RC release.  Looking forward to dropping that later this year.<br />
+
+***
 ## Aug30: Sprint Retro & Planning
 **Attendance**
 - Alex, Junaid, Wyatt, Mike, Muhammad, Nikos, Oleksii
