@@ -1,3 +1,41 @@
+## Sep13: Sprint Retro & Planning
+**Attendance**
+- Alex, Junaid, Wyatt, Mike, Muhammad, Oleksii
+
+**Sprint Retro (Aug 30-Sep 13)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=16sIfwzCDVbLVyZsH7hlvok-inQhOl_sP)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1NN7GuMLxL4IzwP8PXDZ9En4VlzH7eSXf)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=10mJTusz878lxNf-C-XFnOI4YlsZrrg95)
+- 1.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1wU59B6aqFPnGQNDPsul5E1okVT1cit90)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1m1Fzi4KhFQiWJqxOcKRU5rVLBPgyBkQ0)
+- 1.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1m9yaJo9VxCzWPBBXDfHoWEOA8P9osGCl)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1hDDo03mLf8EpFKlyfuZuCR32uhzJ6C7B)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=12BJYqsyVWmswlvWszUw2_kWDQ3pSznoP)
+
+- The team ditched the standard Burndown chart and replaced it with various statistics.  Will be adding to it in the future.<br />
+
+**Sprint Planning (Sep 13-Sep 27)**
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1My8JxsUXSO7UHsNx_sqI5gfCSpKGT-nv)
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=1qE8KQj9129lXyQNtFtoKwGUXUebGbn8x)
+- 1.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1upt1JwxNcyZ3vfQLPDl6jbsMa-qoPIf6)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1-Gg8e_SEjhvRKMFe-geALPGUt1AOnAvV)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1RQJkyN3DeF-T_KZ4-MU2sSawHDkQFmnw)
+
+***
 ## Sep6: Backlog Refinement
 **Attendance**
 - Junaid, Oleksii, Muhammad, Wyatt, Mike, Nikos
