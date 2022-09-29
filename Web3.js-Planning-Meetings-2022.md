@@ -2,6 +2,52 @@
 **Attendance**
 - Alex, Junaid, Wyatt, Mike, Muhammad, Oleksii
 
+**Sprint Retro (Se[ 13-Sep 27)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1pnaEF8EGfQ9OzwC1pcRK1Vpxf33kYeMR)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=d/19NB5gGMrObj5ej5RbCq1n8c8aG2N4Kh-)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=10HQ8O7z7bRC7V-h1v0ljl6JWfl2kKZvE)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1ElpztROsyyhCGC1pdnJH5yMSx6eh87-T)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1K7lpWgze0EEh4gm6oHl39H5KP2m8ChwC)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1WfwmlVBBM_9vv5507iHS4MV_NLpVsvir)
+
+- Generating new statistics to review with the team on our Sprint Retro.<br />
+
+**Sprint Planning (Sep 27-Oct 11)**
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1ecbfz4k5xhGf7mGErXmHSLlmgG-VUU0b)
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=1sWBWr67YhGpK0sz1W4HjDc2VVaUvtxQ4)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1OoxuENYiMOo7zwNGwIvdYEESR6m_ZXEH)
+- 1.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1ib9HDsq-4UkcBWnMMCVjnj6HKsWYl5-C)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=14on98KjA4SFfMBIWBfmOgO3FoOJkv1h9)
+
+- The team will start using the "High Priority" tag within the sprint to note Sprint Goal items(priority).<br />
+
+***
+## Sep20: Backlog Refinement
+**Attendance**
+- Junaid, Oleksii, Muhammad, Wyatt, Mike, Nikos, Alex
+
+**Backlog Refinement**
+- Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=12pRU5W3x_hhMnJ1C9_C-1RTG9bmJy77t)
+![](https://drive.google.com/uc?export=view&id=1oDyUEyuZ-PHdNnjk0Umgz47ilgSUJRuj)
+
+***
+## Sep13: Sprint Retro & Planning
+**Attendance**
+- Alex, Junaid, Wyatt, Mike, Muhammad, Oleksii
+
 **Sprint Retro (Aug 30-Sep 13)**
 - Discussion on Sprint
 	- What Went Well<br />
