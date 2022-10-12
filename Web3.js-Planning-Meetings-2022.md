@@ -1,8 +1,58 @@
-## Sep13: Sprint Retro & Planning
+## Oct11: Sprint Retro & Planning
+**Attendance**
+- Junaid, Wyatt, Mike, Muhammad, Nikos
+
+**Sprint Retro (Sep 27-Oct 11)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1Rt29jNkfAnAUySNoH7T5gBAXsYfpyu0m)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=118seCnjIPY4DG4XqV83s6xFpaY5eOoYp)
+- 1.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1fS-goEqn_viqP_6XJLsLM0hfbvmD8tui)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1SDEGZ3Z8pO3nRSOR3LFAc2_0-ao0qjG3)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1OW1Zklle5ZED8Juwha70BfZNbhdN1875)
+- 1.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1a3XyTavGO66Aspq4qejRcLG_cR5Mspd9)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1If1dStDmxLFQXhl90Szlh8vokqcYncku)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1W62RvKFDIG4oFBZkLOKrriS82zI5gQzM)
+
+- <br />
+
+**Sprint Planning (Oct 11-Oct 25)**
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1GyitngckCt8_WbWzpQpKhwrI3EMLGUc7)
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=1kNPwixTqtmFVcN9UrlBGHHDQ5fZXda7F)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1qJX3YSHW09oDGKqZhvQkS8hft0XqVAWb)
+- 1.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1WQRFZooag8TE4Z_iPq0re7ET5MQU2ezR)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1PW6iWcuA_nPgMLPct2XWP2sqn5oldm5b)
+
+- <br />
+
+***
+## Oct4: Backlog Refinement
+**Attendance**
+- Junaid, Oleksii, Muhammad, Wyatt, Mike, Nikos, Alex
+
+**Backlog Refinement**
+- Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1_o6qzkTmqubXBJ4iFiRdyhHml55vXvul)
+![](https://drive.google.com/uc?export=view&id=1brDiFkvxbxMUHo7CoiMA8kvLbyZyqZRk)
+
+***
+## Sep27: Sprint Retro & Planning
 **Attendance**
 - Alex, Junaid, Wyatt, Mike, Muhammad, Oleksii
 
-**Sprint Retro (Se[ 13-Sep 27)**
+**Sprint Retro (Sep 13-Sep 27)**
 - Discussion on Sprint
 	- What Went Well<br />
 ![](https://drive.google.com/uc?export=view&id=1pnaEF8EGfQ9OzwC1pcRK1Vpxf33kYeMR)
