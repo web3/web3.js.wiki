@@ -1,3 +1,48 @@
+## Oct27: Sprint Retro & Planning
+**Attendance**
+- Junaid, Mike, Muhammad, Nikos, Oleksii, Alex
+
+**Sprint Retro (Oct 11-Oct 25)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1a_gzM6190plxqcNdkdZknVR9NkGPQYyc)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1vu3gcXBnjbb9rjWdqCHek7NZeIeI3YqW)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=1z_nPBS6nA4c-i6nkfwhezKp8HAVgxN1_)
+- 1.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1Mi-3dQM73fjuHchy4KQJK4V_a2tjbnmV)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1RGm8MXv-Ece87VkkeGDuWNXaQWeApAx0)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1nfF-IY3g5Xj0o0vqSvjusFkd4wnLJcKE)
+- 1.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1C1ZprQfMVNXPIG_y8XsUgpMSmXGGs6dA)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1nLPsNypTdT0F7Ce4UCYYtvN8t3cuQVdL)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1MVHr956VKq-1v7kivhmQ1GO96V0qUUSV)
+
+- The meeting was pushed back 2 days due to the PM (Mike) being unavailable.<br />
+
+**Sprint Planning (Oct 25-Nov 8)**
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1oSusZF_mIzKIhQTIhEguxY7G6kGZUXlz)
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=1hhsfTy0jlRaqxKvBKoaj_HKIxDRJCyoa)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1oLYMmZ1Slmat0UzbDX_d_r_JvwqnVZZO)
+- 1.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1A99eNdOAnkenVIbvfpI3u7fTG14365dX)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1eHWxEb41No7KxNe62_HWVfnFUqUXarw3)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=11uCKS3wdrm9kShjuoE3nv_Mjxu963hr-)
+
+- The team is planning another 4.x Alpha release next Monday - 10/31.  <br />
+- 1.8.1 RC is scheduled to be released Friday - 10/28.  <br />
+
+***
 ## Oct18: Backlog Refinement
 **Attendance**
 - Junaid, Oleksii, Wyatt, Mike, Nikos
