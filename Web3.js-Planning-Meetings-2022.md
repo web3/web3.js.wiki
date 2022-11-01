@@ -1,3 +1,13 @@
+## Nov1: Backlog Refinement
+**Attendance**
+- Junaid, Oleksii, Muhammad, Alex, Mike, Nikos
+
+**Backlog Refinement**
+- Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=12mP6AH07Y_181Q0W52EqUEGV8bQqQoOl)
+
+- The next 4.x Alpha release is coming this week!  Keep an eye out for it!<br />
+***
 ## Oct27: Sprint Retro & Planning
 **Attendance**
 - Junaid, Mike, Muhammad, Nikos, Oleksii, Alex
