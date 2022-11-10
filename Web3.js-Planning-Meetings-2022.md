@@ -1,3 +1,51 @@
+## Nov8: Sprint Retro & Planning
+**Attendance**
+- Junaid, Mike, Muhammad, Nikos, Oleksii, Alex, Wyatt, Marin
+
+**Sprint Retro (Oct 25-Nov 8)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=13rb7Sblp_ZzVLifG3j2mRh-dnPblR4CC)
+        - Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1N57-L8LE9_hSunadDy5o7D5EuOwKbWqG)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=1iLcHWs3-_byph022Vj-LsltYmCBBpUk6)
+- 1.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1qvOoOrkPfmSkK5MGUG11_7ABHKhhMOvn)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=12d17fDaBiq1FedGc03hRw65v1ZK2dfPL)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1owYG1FiD4SENtssISLUj8znD5Od6pfM7)
+- 1.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=15wswIjDkMqyyVWsjEulTgx1eDV0OGUkF)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1wZDZ0upAPEQsZz8COaSJSVOYFnD849o7)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1yeCCXthJ7w-JdnTGez4l0ljahYSJh0FC)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1SsVdkNrAW844MXTTHAF3K1cipyC_fHsb)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=1WP3qXjjG1Cs03i6npRfdgrJisBDjTjuy)
+
+- Released the next 4.0.1-alpha.1 was released! <br />
+
+**Sprint Planning (Nov 8-Nov 22)**
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1VxaCF8g3PQnHOnCr6dhw34rg0Sx1PP8F)
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=1zJUuw03v7OLwXJzGCmpXJRRjTNqm6yjB)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1wIu6m08qbpPfQCywwFBRVWwZrbjQsMPf)
+- 1.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1s14j_Odezy3PnbZ74Hjy6CYCk5UzZjpC)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1OFetyuWaxDHPwl4gFVtOQvOSBKwHfBCA)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=126RTFzs8SWLPbEHKVvUOiH-gVre7vLPl)
+
+- 1.8.1 will be released this 11/10/22!<br />
+
+***
 ## Nov1: Backlog Refinement
 **Attendance**
 - Junaid, Oleksii, Muhammad, Alex, Mike, Nikos
