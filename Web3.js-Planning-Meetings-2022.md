@@ -6,7 +6,7 @@
 - Discussion on Sprint
 	- What Went Well<br />
 ![](https://drive.google.com/uc?export=view&id=13rb7Sblp_ZzVLifG3j2mRh-dnPblR4CC)
-        - Things to Improve<br />
+	- Things to Improve<br />
 ![](https://drive.google.com/uc?export=view&id=1N57-L8LE9_hSunadDy5o7D5EuOwKbWqG)
 	- Action Items<br />
 ![](https://drive.google.com/uc?export=view&id=1iLcHWs3-_byph022Vj-LsltYmCBBpUk6)
@@ -43,7 +43,7 @@
 - 4.x Issues<br />
 ![](https://drive.google.com/uc?export=view&id=126RTFzs8SWLPbEHKVvUOiH-gVre7vLPl)
 
-- 1.8.1 will be released this 11/10/22!<br />
+- 1.8.1 will be released 11/10/22!<br />
 
 ***
 ## Nov1: Backlog Refinement
