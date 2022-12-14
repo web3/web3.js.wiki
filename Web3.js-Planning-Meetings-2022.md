@@ -1,3 +1,89 @@
+***
+## Nov22: Sprint Retro & Planning
+**Attendance**
+- Mike, Junaid, Muhammad, Nikos, Oleksii, Alex, Wyatt
+
+**Sprint Retro (Nov 22-Dec 6)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1gyxohEB3yvXufrPEHT2s1q0GCgHAhuSp)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1tv6dUeWZn73Gje8XaZe_ebORVB02TGOH)
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1FNTz2xX2eqHuUnA3rjAjKVfOdS5vVVxY)
+- 1.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1Xy-Cn0UhNJQeZAUJdyE1-0py1D-dSKuP)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1GKs19zVCflgNCla8ehg72eMcG8Mi9I1g)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1do8YHB1sru_X1sSgCJbj1eZg_-weNNRv)
+- 1.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1FHViTNqPvR6l4X5QcemadHIEiiqSTtXI)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1IMJOR6srFcPOlmE7hqX3bogzkznYGhgU)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1XnJHFg4J5ppIujJyguLAhuJFStLLXRCo)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1LpYShfGv8mUDymnuiUsg0jChoVC94BiR)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=1GlBH498OEHLwWFekE_z_f0ItBiA3iQO-)
+
+- The team will not be starting a new sprint since there isn't enough time to complete it before the ChainSafe holidays starts Dec 17th. The team will be out from 12/17/22-1/1/23<br />
+
+***
+## Nov22: Sprint Retro & Planning
+**Attendance**
+- Mike, Muhammad, Nikos, Oleksii, Alex, Wyatt
+
+**Sprint Retro (Nov 8-Nov 22)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1XQaNbbadUj6ypgDoxXrbAUUy2c_BEMWl)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1drHIgS5UaCmB0Ltu-ZtEfjO-9MIcIrRD)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=16-k2x0xNjeVmjVh16AoCkIZxPaq63fY5)
+- 1.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=14wrwLTk1LfKjTZ3VODwcE2LQUhrIKraQ)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1WGbuzMz61Rla-JP8-r1SQ8fHnSp_-Vjv)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1OcMVVgQ9Pour1uWKI1YIvVHDqZT7LOwO)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1MjJQri6npJsiY8LfeEJTwltH0vPs-vBD)
+- 1.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1vuzlJCUWSquEuuF2e5WUKR3syCwYnK87)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1xLvC7p9OiNH-Sk_8RGb9iTNanFwi-rpz)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1R1Q-X5ZeuEc_BK03q2g8-0cW9RnHyg3a)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1R4cAI8jYNDl-I15UeF9JqQIwf9ysQb-F)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=170cofIWt-1bC71j3Mkw44qkNGykwERSD)
+
+**Sprint Planning (Nov 22-Dec 6)**
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=13Tgpc0TRg8N0f96icBdGX-oARtqNNfB_)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1sJZuD4SPTsLIWNOqR-9WgzhttbyVSzNu)
+- 1.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1XXpWcBUIf_KgRgNOcIuaUcV_uvhI1W9X)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1VFZcOUUJ91T9nRetW1AfQkdEgdTrFZF_)
+
+***
+## Nov15: Backlog Refinement
+**Attendance**
+- Junaid, Oleksii, Muhammad, Alex, Mike, Nikos, Wyatt
+
+**Backlog Refinement**
+- Administrative Topics<br />
+![](https://drive.google.com/uc?export=view&id=1BJI_SXF9J2ZmNjdYPu3jLAsmoT3D8KGx)
+- Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1NtViHVPSgCq4VrmAkSQqGOpdFUxwiLwL)
+
+***
 ## Nov8: Sprint Retro & Planning
 **Attendance**
 - Junaid, Mike, Muhammad, Nikos, Oleksii, Alex, Wyatt, Marin
