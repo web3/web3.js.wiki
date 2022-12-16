@@ -1,5 +1,5 @@
 ***
-## Nov22: Sprint Retro & Planning
+## Dec6: Sprint Retro
 **Attendance**
 - Mike, Junaid, Muhammad, Nikos, Oleksii, Alex, Wyatt
 
