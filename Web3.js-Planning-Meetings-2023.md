@@ -1,5 +1,5 @@
 ***
-## Jan3: Sprint Retro & Planning
+## Jan3: Sprint Planning
 **Attendance**
 - Mike, Junaid, Nikos, Oleksii, Alex, Wyatt
 
