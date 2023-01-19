@@ -31,15 +31,17 @@
 
 **Sprint Planning (Jan 3-Jan 17)**
 - Discussion Topics<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=1KwiWUdGnTFFGhBlqyb8lNmLPzoDoQEvz)
 - Sprint Focus<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=1p-RFOrH2j6qybJ5LMNMLGXgsZFCcXk5U)
 - Sprint Goals<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=1mam30yNctMg3t6zIgayPAhgBhXIH-xkx)
 - 1.x Issues<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=1hro-WrRInQh0g7_qlyckQaFc9CmE9CaV)
 - 4.x Issues<br />
-![](https://drive.google.com/uc?export=view&id=)
+![](https://drive.google.com/uc?export=view&id=1yuvugnO9XxZp9c1XquCJk_KjoFWgJ5PD)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1dr7tdeXaw0U_6wL5WZyLlRpJMDHHlDIY)
 
 ***
 ## Jan10: Backlog Refinement
