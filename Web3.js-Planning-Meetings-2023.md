@@ -1,3 +1,46 @@
+## Jan17: Sprint Retro & Sprint Planning
+**Attendance**
+- Mike, Junaid, Muhammad, Nikos, Alex, Wyatt
+
+**Sprint Retro (Jan 3-17)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1cpC8Nhmlu4ZQP-ulEDvr3WMFqop7ydP1)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1EiW_PcZWcNA17b03BuP1e_V-_HWwhHmp)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=14ACA14gNpoS485g7FWSHL0W5qLyoa73I)
+- 1.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1wr7yxP2moqtleH3ZV3wK1z3-1PDX_Fd_)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1pn-ekabwq5a8lJ-9b1HuRlUBqvSJ4YK-)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=12m5wTuSJJY6cfOA_nwP-IeO-TiyYZ9nV)
+- 1.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=17LrGc1XAZRzVBbmtX3e8QV_k4UyOSpMS)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1q4utxNdIabFfrV1p3JyMfkpz154Lr2nb)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1qCzWjGNrKIsS44mys0Tpdqk4vr07SYtp)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1uFa_im4dvRi03ctonZ7T_UXwQEw0OOZG)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=14dGhJZdREqHwwQHYlv7OOWF9mMHLrRT4)
+
+- 5 issues without points assigned.  Looking to improve on that in the next sprint.<br />
+
+**Sprint Planning (Jan 3-Jan 17)**
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=)
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=)
+- 1.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=)
+
 ***
 ## Jan10: Backlog Refinement
 **Attendance**
