@@ -1,3 +1,14 @@
+## Jan24: Backlog Refinement
+**Attendance**
+- Junaid, Oleksii, Alex, Mike, Nikos, Wyatt, Muhammad
+
+**Backlog Refinement**
+- Administrative Topics<br />
+![](https://drive.google.com/uc?export=view&id=1iyITDp2da-4VsrHQn0egfYn9QSSvdxzQ)
+- Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1504oRgAxLVq7C6DWY9pe590HiF1-8Imf)
+
+***
 ## Jan17: Sprint Retro & Sprint Planning
 **Attendance**
 - Mike, Junaid, Muhammad, Nikos, Alex, Wyatt
