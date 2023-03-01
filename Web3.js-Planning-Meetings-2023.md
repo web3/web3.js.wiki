@@ -1,3 +1,46 @@
+## Feb28: Sprint Retro & Sprint Planning
+**Attendance**
+- Mike, Junaid, Muhammad, Oleksii, Alex, Wyatt, Nikos
+
+**Sprint Retro (Feb 14-28)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1ovwEzf15qTZ3LhqNXtly7u3DkkXb4keo)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=123Ujtb9eqYmeNAdM8oIuO9X8_zKp2s-m)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=1Y9aQ_jcEkY8LaX9SpUxADATo_Y5gnRRR)
+- 1.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1zeCiPJkGhTDLaJRRBYeVTLqTf7CQNLAz)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1PzBiFHUHuSvXwEgG2gwVntGAREKnQgUP)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1tQCtvYqf1tVmxN6_2f6lrRiNRedb6YEh)
+- 1.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1cgX0pfEKsNijb3KQfXo0NaCMabtdaZxs)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1fza_CT2tZx2aBdozooAJ4iv2VesUBQ-x)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1c3TqkJqzadQsl2dTlqOhF73An0sojsbK)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1tMu7pYuG25f-KlfAAfOXuUedNiNiHd9C)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=1NHm7ypCX8cvxEh5hVGUDbh6A4F5uJ_kr)
+
+
+**Sprint Planning (Feb 28-Mar 14)**
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=1Vzz6HZ1HkSa4di5nFLjl1QYzlzYehbph)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1U6xnb15hmELE5MtdivpMiIs019wnfK7M)
+- 1.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1rjNeh0TyufnqSPBYPgLhus3UIfhDW0Dx)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1Cm20_QIEOTfL0zUPuz5Z4D2exruaHgDR)
+
+- 4.x RC0 release is coming soon!!<br />
+
+***
 ## Feb14: Sprint Retro & Sprint Planning
 **Attendance**
 - Mike, Junaid, Muhammad, Oleksii, Alex, Wyatt
