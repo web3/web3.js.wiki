@@ -41,6 +41,17 @@
 - 4.x RC0 release is coming soon!!<br />
 
 ***
+## Feb23: Backlog Refinement
+**Attendance**
+- Junaid, Oleksii, Alex, Mike, Nikos, Wyatt, Muhammad
+
+**Backlog Refinement**
+- 1.x Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1UzonhMDKlac829HpVehbStI8OAEHVVHC)
+- 4.x Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1OaBVilIxWFlZh09Zm4WxfRBLYWeJ-qaH)
+
+***
 ## Feb14: Sprint Retro & Sprint Planning
 **Attendance**
 - Mike, Junaid, Muhammad, Oleksii, Alex, Wyatt
