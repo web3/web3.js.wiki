@@ -1,3 +1,18 @@
+## Mar7: Backlog Refinement
+**Attendance**
+- Junaid, Oleksii, Mike, Nikos, Wyatt, Muhammad
+
+**Backlog Refinement**
+- Administrative Topics<br />
+![](https://drive.google.com/uc?export=view&id=129r9J9IIS0QvDbBgtE5dnoH-x3pQMrXS)
+- 1.x Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1FvPrc0oT90AuBxeBvcjHUBO93qKm6RqF)
+- 4.x Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=14aMHkrOIUMoP9mPLnKWKbVP48cujNIq_)
+
+- Regarding the 2023 4.x roadmap, things are going to get really exciting soon.  Look out for the 4.x RC0 release coming soon.  After that, future release will follow shortly after.  A full 4.x release is around the corner.<br />
+
+***
 ## Feb28: Sprint Retro & Sprint Planning
 **Attendance**
 - Mike, Junaid, Muhammad, Oleksii, Alex, Wyatt, Nikos
