@@ -1,3 +1,58 @@
+## Mar28: Sprint Retro & Sprint Planning
+**Attendance**
+- Mike, Junaid, Muhammad, Oleksii, Alex, Wyatt, Nikos
+
+**Sprint Retro (Mar 14-28)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1NpOpwqy7icIo22nTYQQSZKutZh6X12wV)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1GwTLkBNJkcp8DZy9rxVugoxV1N90NYQI)
+- 1.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1yr4NZhv_BJB2sAVcFsSyiA7P59a9Uxzz)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1eWBJJkCA5reYpLIbf3qrCp-e6ZJomEyw)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1tzY2hCQK23P01AGE5hPrjoTyGLqjcsRj)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1AReTSD8T0lBmttYHfY_qoV-bfgkX0U5E)
+- 1.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1IWaH9ADGXFsO-kR8BveZ4TJR-Ru5fmpy)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1KIDFJYlezed2Srfoh3sgw7sJLduaonY8)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1unitEbFfb6vbAyYS6-lJ3pi3zMJ0zpt7)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1mKFUoeCPVca8nTItPIOALt8loXDwmjpy)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=1uNlK7tcpUUc_T7uBZBRlJQPsRqIGKHJl)
+
+- <br />
+
+**Sprint Planning (Mar 28-Apr 11)**
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1ghrX2hvvTFvIlogFRCjXXnfoDuo5MMlV)
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=19qldvMg07fuYZVy18WQGjAAEjAu_cqwj)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=10mc381NL8kgcDetrJR08zuubgrzePbO9)
+- 1.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=170FqzsKLF7fvUnhCzwuUhXvkTZUx_VDw)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1f8W7wv0Fu8Oz1ZCkEoQ2jrHSZI2cpKLx)
+
+***
+## Mar23: Backlog Refinement
+**Attendance**
+- Junaid, Oleksii, Alex, Mike, Nikos, Wyatt
+
+**Backlog Refinement**
+- Administrative Topics<br />
+![](https://drive.google.com/uc?export=view&id=1ztTbTAGYPQLxoLBOaXem1R6s4XSoDxLq)
+- 4.x Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1cETUqrM4fOFoFw-I6z7QihxiJc0WssuH)
+
+***
 ## Mar7: Backlog Refinement
 **Attendance**
 - Junaid, Oleksii, Mike, Nikos, Wyatt, Muhammad
