@@ -1,3 +1,45 @@
+## Apr11: Sprint Retro & Sprint Planning
+**Attendance**
+- Mike, Junaid, Muhammad, Oleksii, Alex, Wyatt, Nikos
+
+**Sprint Retro (Mar 28-Apr 11)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1SjQGLWNvJflEn7dsqu9jLlzQas94FlyS)
+- 1.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=15A1V8gdMaxdDvTCKal12BAPQmhz2keSO)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1Z6AC_aCefTkXltzlPqlIhClsoi9_ir5Z)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1G5_9BRd6oQgsvfMLzZYeA-B70t1Mp5Le)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1uCarNPpJ9FsnmIkCKu77JAs2eLap4FR9)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1vwndIBfJfKyDeXAP680oaxNQEKCIbAYK)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1--XINXQJkyWBric7sNp3fs7l7-1deMem)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1Au5p1vyo_CruldXf9eVLh0H5Pr23dLZz)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=1s5Dpal2juHo-mucHz0C88zOCBI6Ns-Xs)
+
+- Hit the 20 point goal at the deadline!<br />
+
+**Sprint Planning (Apr 11-Apr 25)**
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=1G-O6f2jM5oIvgcxPS9xbbeRYU7qqM8Hl)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=17l6ccefwLLuK60TpFy98a7Y2z94fiSuK)
+- 1.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=17b5VQjGT565zJ6SMrIhlCUiSXfTIQeyQ)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=11Evr_4W-I1e7SX4eKb2PshXelsucDRMK)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1D9lvl6DGaB32tvT-4WS_CLKO3BFdRWVs)
+
+- Sticking with the 20 point goal.  Getting superstitious now.<br />
+
+***
 ## Apr4: Backlog Refinement
 **Attendance**
 - Junaid, Oleksii, Alex, Mike, Wyatt, Muhammad
