@@ -1,3 +1,56 @@
+## May9: Sprint Retro & Sprint Planning
+**Attendance**
+- Mike, Junaid, Muhammad, Oleksii, Alex, Nikos
+
+**Sprint Retro (Apr 25-May 9)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1qzgROFpLMUY6KzMzW3rtwc09HzuR_rdT)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1PW-ezlsRepMjsww_DmQx-GoCSVnUuWjC)
+- 1.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=181fpr6qA5perxUh1cJDdExdO-Qr631lA)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1_SQ13eTpyIWzL5UVfBmLhb7rDY0eZ8vW)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1BIWY-WfUEOPWlaA53MmFVE_Yi1uph37X)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1oMZ-QjRmXyjc1GjFIcE7bWqficeBw_5d)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=119gfu9YlIyMTStHfF1afyTC0ULlhLX-Z)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1X91lW8A4wakdHqNFei80urVtkCzunQG7)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=18_im2mqyNErP_A-YtN4wErXwGBPJipar)
+- Trailing Velocity Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=10iMAxTHL394ALNr46rF_iMjFAcpHv_5q)
+
+- The 4.x Full Release is scheduled for the beginning of June 2023!<br />
+
+**Sprint Planning (May 9-25)**
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1lsqAP1O0ghgYjg0fjkh18bA2srQ8SRBK)
+- Sprint Focus<br />
+![](https://drive.google.com/uc?export=view&id=1FJ_JVVaWecDsW159WDoAbm8BpAOP7BqU)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1ltCkTzDctACs2GnyQPmqaNkAF9VH8-iy)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1QNsAT7nrL_ew4lIUPYmm6rKOHuS7RA_j)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1SJJccvY7HPTBLpiy7EDYe-g_KTcLZ1z6)
+
+***
+## May2: Backlog Refinement
+**Attendance**
+- Junaid, Oleksii, Alex, Mike, Nikos, Wyatt, Muhammad
+
+**Backlog Refinement**
+- 1.x Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1oghlsMbC6PQIVimHOPq__TZRtFnPAI9e)
+- 4.x Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1xrF2oMyIfkeOw6lPnRz5mXewv2ZJBkiN)
+
+***
 ## Apr25: Sprint Retro & Sprint Planning
 **Attendance**
 - Mike, Junaid, Muhammad, Oleksii, Alex, Wyatt, Nikos
