@@ -1,3 +1,112 @@
+## Jul11: Backlog Refinement
+**Attendance**
+- Junaid, Oleksii, Mike, Wyatt
+
+**Backlog Refinement**
+- Administrative Topics<br />
+![](https://drive.google.com/uc?export=view&id=1UtmMutnyIdgj1_2twXFAZ4_JWVLnRuEi)
+- 4.x Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1ZHtR2TZMLvvvXn_ctK4_GqovVyxPXm8E)
+- 4.x Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1phWvsmPxQg5QQOqY2lp6dt0uhRtQ_l-o)
+
+***
+---
+## Jul6: Sprint Retro & Sprint Planning
+**Attendance**
+- Mike, Junaid, Muhammad, Oleksii, Alex, Wyatt
+
+**Sprint Retro (Jun 20-Jul 4)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1CPSt_-0U381gttSY5CqSNuAg9gLfmqLT)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=15c4IUijZsI-D785Xyw4DI4TskTQ1HYz3)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=1MWWwTGGPog0TulSVdmFJnzb5MU5XctJm)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1xBSAAvQaH3Kd1OYvVlMvmzmGQ07JNcJH)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1E1bAZNXWUcu-1j0J7fDrolvh6e0F5bOj)
+- 1.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=15_za0Cg42hV-rNtGcLKYhMJZTIFfHeb7)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1wHwIuVH3p8o9DT4evWaBkQdwe5qgeTv9)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1mY-0yJ2HC2k3zPbo8toHk1azZlZuCGmH)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1JkWLs0FMIfuWDIz123mSldH5N8GU6Qlt)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=1I5ZMW3ILmM0sF5lWTztcpiNOWG46pjAa)
+- Trailing Velocity Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1BPLyF0wg4NUGh6HT7_hVOPxcPwcCBlLG)
+
+- <br />
+
+**Sprint Planning (Jul 4-18)**
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1GAEuY2SJToEbjxz37I1rXFYTqBHfplH5)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1hwVZpVcK1UrGLOPoGwq18c8buB5Brt7i)
+- 1.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=17NFjzd4X4ATN7ydb2otLJKRRYqoQiBwF)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1L83cLvEyA6fQtV1tfE_VA8nZ-uOy9j04)
+
+***
+## Jun29: Backlog Refinement
+**Attendance**
+- Junaid, Alex, Mike, Wyatt, Oleksii
+
+**Backlog Refinement**
+- 4.x Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=12WYps8gVJxkObsr3VkL3T7pNC8ViACPN)
+
+***
+## Jun20: Sprint Retro & Sprint Planning
+**Attendance**
+- Mike, Junaid, Muhammad, Alex, Wyatt
+
+**Sprint Retro (Jun 6-20)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1RVUwtTEYj4ye1mqiA5Ct8w7Ynb5hNRmG)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1YUBLfQTCW26t2hfGvXgvWcxd7WXddEz_)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=11xCgsCYDtp-et24gcfSa8e7QDFyXbmEB)
+- 1.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1eptscBfzo_UCgl-mEE6s1utB0frfVyhk)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1rLXj_ehP8zWbrM5SMHh6478XtnRK0g6B)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1_Fmjp-GNMtBDJgK_Vipj3IMT9Illpw9U)
+- 1.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1_o5qS1J2Kw8TJa06MhoemEtW2IKL5tEB)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1vFq4Hpp1hS_tk9jnZLOK7d8fiWwDgmis)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1gRFJJ3-PTnkQzGe8furs8-1B2DGI1CcM)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1HGUYHUltPEWL-XSVkRMp_-iguXHx3FW1)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=1f6ITjNXCVHXMgFVNnUdj0W4oNej2QnC2)
+- Trailing Velocity Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1tu7Dti5Wh79nlgDqFrgNmBTJv3tE4NDX)
+
+- <br />
+
+**Sprint Planning (Jun 20-Jul 4)**
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1hJ8cLgR7wJstdX47gUv-S5RjYT49Nipz)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1goCQ9V7I4BABE4w4vVGt9HblSYUY1eui)
+- 1.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1CvB2M5TsuopQmE_Aoy39OG1EGmyFlhkq)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=14hXpXs2B34NCDVOfDcRSgduK_5L31zSM)
+
+***
 ## Jun12: Backlog Refinement
 **Attendance**
 - Junaid, Alex, Mike, Wyatt, Muhammad
