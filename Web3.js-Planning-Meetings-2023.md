@@ -1,3 +1,52 @@
+## Aug15: Sprint Retro & Sprint Planning
+**Attendance**
+- Mike, Junaid, Muhammad, Oleksii, Alex
+
+**Sprint Retro (Aug 1-15)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1RSCwSX_OnPJTicL4CXlT-Yjs3NxUFgbv)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1yuWzxXE92W-IkBAWF_9JBDjvW3Sl9l0j)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=18_lREphxA-4QI8DCwBMZ2D4b9t6JvDwY)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1qN2_nySXvIJesaSlpGbbxTU3A95TRtyO)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1zk4GLN3oTdGzc59KvS8JDuLhCabd6xt5)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1fKcGXhvHuNGBBX3MJArZK9V40T-5a3pG)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1SryODnha5hrZgPdFoiJPPmIBSBVqsVxu)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=13hIgHRTPqJjVXCxD-ULLgZPYtgN1UygN)
+- Trailing Velocity Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1fVZmDKwy-OfOCvnjDUeoRycjpq_C2g9Q)
+
+- <br />
+
+**Sprint Planning (Aug 15-29)**
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1Wa9ymmOoajdPA55IQlp9aUOiuMPiLS_0)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=14SXPrd89IPXLkscw9cwAXlD6Somt-vnq)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1pxnT2_PcIL3PXrQz3wlh33MBcAcLsyI2)
+
+***
+## Aug8: Backlog Refinement
+**Attendance**
+- Junaid, Oleksii, Alex, Mike, Muhammad
+
+**Backlog Refinement**
+- Admin Topics<br />
+![](https://drive.google.com/uc?export=view&id=1ndHtaEjFjPEIYggkcY25hMQwj14XNZ_B)
+- 4.x Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1REPHJQG1jVdHB48lTTbGX5QjFfRj7RcW)
+
+***
 ## Aug1: Sprint Retro & Sprint Planning
 **Attendance**
 - Mike, Junaid, Muhammad, Oleksii
