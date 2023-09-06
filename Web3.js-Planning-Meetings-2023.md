@@ -1,3 +1,61 @@
+## Sep05: Backlog Refinement
+**Attendance**
+- Junaid, Oleksii, Alex, Mike, Muhammad
+
+**Backlog Refinement**
+- Administrative Topics<br />
+![](https://drive.google.com/uc?export=view&id=1BdWjiymPeo115HEmhxYvzb9oDF7hQs6i)
+- 1.x Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1lqdqJuwh39nRu2bVSOxfP5EiqYzBI6oW)
+- 4.x Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1OEzKt7N2b-kpAHnJXW2QAKeCI8_GiEPK)
+
+***
+## Aug29: Sprint Retro & Sprint Planning
+**Attendance**
+- Mike, Junaid, Muhammad, Alex
+
+**Sprint Retro (Aug 15-29)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1gpDjxn8hb7KhUqsqQcDcjVQa5gyJKxOr)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=16EDdEV-QGXmOLFFCKIRL9exYwue1_A72)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1BV636GXYPhEaw57u4fBXktJzMdk5QC3F)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1WUPYmXl_V7k1IsJKNCdhOj-f-N_Yl73S)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1gQZlSbgGOH9dj34eBok8ivXfOPf281_8)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1HOf9lrwSoIrlZA6VVIiHebfZgP2TXJn1)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=12QbZlpk4SqlTLl_Rn1xQUfXNpiIfWYb0)
+- Trailing Velocity Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=19RjjyDVrD0SLo-NkrLIJf4ceKLodW5qR)
+
+- <br />
+
+**Sprint Planning (Aug 29-Sep 12)**
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1tnlBOU61grw4y45fk1NEGKCGBYbzLqsL)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1EEoLc3c06B_WySJVbODR--pc9ymlqjFO)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=13ljS7w9KuWvlU9peUZI_ZiB5pnZQnaWp)
+
+***
+## Aug22: Backlog Refinement
+**Attendance**
+- Oleksii, Alex, Mike, Muhammad
+
+**Backlog Refinement**
+- Administrative Topics<br />
+![](https://drive.google.com/uc?export=view&id=1Wnmd0C0cYqQMHABUt9QvzS7wscqbbAK2)
+- 4.x Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1bzoqUJDN2uFp-0SAtjnvMGx5sCD5L6Rn)
+
+***
 ## Aug15: Sprint Retro & Sprint Planning
 **Attendance**
 - Mike, Junaid, Muhammad, Oleksii, Alex
