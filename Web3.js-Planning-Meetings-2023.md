@@ -1,3 +1,39 @@
+## Sep12: Sprint Retro & Sprint Planning
+**Attendance**
+- Mike, Junaid, Oleksii, Alex
+
+**Sprint Retro (Aug 29-Sep 12)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=19MJ9sHQip0N_3pzJOAiuXzaDJRwq7JwQ)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=13gELNFxfZL9AJp9NO6xjEMMxryaYuaVZ)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=1VmldT29CU4O_nIyuVa4Vl2oWUP4dn1c7)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=130vvXhcL9PsRdq3842AxKQYenzXxoWzx)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1J-gEgxgWcPhFdLtWSP-z4Kp4VFIK4Wwb)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1sGmswPppshs0icvY6Vxrm-1A8Uqcuqhr)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1MNLacEBSiSxmxo82zrRldKC-op7aySIR)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=15TQ78QjknCACms43QeGiBmeBv6SSEp2c)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=1Zq1V4fOvDtofo0suAEMf7B2K1KguM30P)
+- Trailing Velocity Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1k2tOR8uzA8VfHKaR8ZuGGz7ckVsLVUBK)
+
+- <br />
+
+**Sprint Planning (Sep 12-26)**
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1MB7h9DK9w_snLG3km0hsD5llCDINfzQk)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=15wcP4a7ka-oaOG_uf-esEnHA6qtY-qC3)
+
+***
 ## Sep05: Backlog Refinement
 **Attendance**
 - Junaid, Oleksii, Alex, Mike, Muhammad
