@@ -1,3 +1,52 @@
+## Sep26: Sprint Retro & Sprint Planning
+**Attendance**
+- Mike, Junaid, Muhammad, Oleksii, Alex
+
+**Sprint Retro (Sep 12-26)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1EVgEpbpRprvqXSyVkb0RrVPm2crwNQsQ)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1BWDgBTD0PPEZ3aAQSzrE6YKkroH2Szlm)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1BdGYkik4Dkw4BE1axHkj_MfoBZrCxqMS)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1PjwrQmNn100PtTk-546A5_5K2uHL1G4H)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1AHhRPFaarJimsV6ad6yMvGUHrx-hLev_)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1njx4tH4IhEA1j2XTNXjckx8SEgZjBi5e)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1KHFpbcH11qHTlq4UCOPBY84erQy1qWdy)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1QB7QfUquID7g709oGB2aEM30UVIos1SZ)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=1lgMqGhWsnhBmkeOTP0k6QqRku0ieAFGo)
+- Trailing Velocity Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1ZN2HudSTxMyDjbq8ugAGpW3wOC97hi5v)
+
+- <br />
+
+**Sprint Planning (Sep 26-Oct 10)**
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1OlsUnM4hwVzzkyBRFNB8OAPkffEX8azR)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1vIpR2d4zhuf89-8odRGuQkkfWFPpF8ci)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=131XHLHa3Hx4Q8g8g1Jnvryjhy0X7qdnY)
+
+***
+## Sep19: Backlog Refinement
+**Attendance**
+- Junaid, Oleksii, Alex, Mike, Muhammad
+
+**Backlog Refinement**
+- Administrative Topics<br />
+![](https://drive.google.com/uc?export=view&id=1op2WKizfyMVSC2AvlIMME4YRwkciieFS)
+- 4.x Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1xCNfF2_618cTtpaOO9TKifse7YoqMaLE)
+
+***
 ## Sep12: Sprint Retro & Sprint Planning
 **Attendance**
 - Mike, Junaid, Oleksii, Alex
