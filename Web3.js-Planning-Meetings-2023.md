@@ -1,3 +1,54 @@
+## Oct24: Sprint Retro & Sprint Planning
+**Attendance**
+- Mike, Junaid, Muhammad, Oleksii, Alex
+
+**Sprint Retro (Oct 24-Nov 7)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=16_YKSGFiAcur-hmKyFV9K2KjDP8dmpH2)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1lBHz4AGcQYJ9MJAEhghIj-tyXXn0boNW)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=1RaLwRZg2BzeFlJ9OzmiCSk_tCeCLiHqg)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=12os5wKjH9YDH1LgrVmWf896J2g_U0DI5)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1UTlHoL5DQ9F-QlsOiP3_CVvZD-Lfzlv9)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1OJxpYGRtNLn-UasrBlLRZ97ghjlFm4CR)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1PHwXMkSeXHz6UJ8994q8kb0CPV9jZF67)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=181G7BbFib8SNpKCNU8CTWt890eEdPmG9)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=1DLh29GLdREuIfmw-H0OzWlSXzI9yxZZh)
+- Trailing Velocity Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=11hX6eFmaxXVBg5Q2RC1q2pU_-R-EPlsI)
+
+- <br />
+
+**Sprint Planning (Oct 24-Nov 7)**
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1eOcc7tJYkT2N2XitUylb_WYw5wtCAjJG)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1trPnehkuN6-t1Gsjv7BR12PTvcFy6Jji)
+- 1.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1s-6wu8mP1uqSM45NxOcSrtN4fZ1DitMM)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1LjswE38pqAzxXxyjFp8axFWzmuwA7IgW)
+
+***
+## Oct17: Backlog Refinement
+**Attendance**
+- Junaid, Oleksii, Alex, Mike, Muhammad
+
+**Backlog Refinement**
+- Administrative Topics<br />
+![](https://drive.google.com/uc?export=view&id=1nCWjyhphoFeXnJ0_-ZYnjCZMDSIsKGFp)
+- 4.x Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1CoJFVn8W4vpOPPY7_qn9A1jWC2l1FUy-)
+
+***
 ## Oct10: Sprint Retro & Sprint Planning
 **Attendance**
 - Mike, Junaid, Oleksii, Alex
