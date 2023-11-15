@@ -1,3 +1,67 @@
+## Nov14: Backlog Refinement
+**Attendance**
+- Oleksii, Alex, Mike, Muhammad
+
+**Backlog Refinement**
+- Administrative Topics<br />
+![](https://drive.google.com/uc?export=view&id=1HXpHQmbmNdbmjoisKqKp-yIrkoP4fYN4)
+- 4.x Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1KcLZxOZDr1gDRD9zUzGgZaa4MSJr_YBd)
+- 4.x Discussed Topics (cont.)<br />
+![](https://drive.google.com/uc?export=view&id=13l-Xg0jfO4f9SshTcViR8AXetsXSuMr3)
+
+***
+---
+## Nov07: Sprint Retro & Sprint Planning
+**Attendance**
+- Mike, Junaid, Muhammad, Oleksii, Alex
+
+**Sprint Retro (Oct 24-Nov 7)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1eq6peEz8WxNqOjqLy4vCMkPoF0Xgs3Pb)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=15c3jTvcQATQUeVHxBamoKFfyuT8gzKxC)
+- 1.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1IWgR2a-fy4QO6alLLldFmv54yXOdYUCk)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1YXeCsfgCe1JvRsxd7CU1O43PFNYr0vUZ)
+- 4.x Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1LPwzf2uSCAcF6pU1EJqc9pu5rN0nHKyo)
+- 4.x Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1Fw1jcsz-k3mRgIFUWcqE0mUFCftYfm83)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1ITadv5YlzMsOw3LUOLupbK69I6eGJh7n)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1japY_7ZWUjLv7O9ZamM9a7d3JAnT6AOx)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=12zHj3xGEemtQ74eQ2IwGo9lwg62tlUtg)
+- Trailing Velocity Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1rgUmkVqUKn24_uTl23PSGk5j9rOezW2q)
+
+**Sprint Planning (Nov 7-21)**
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1DZFuHGCmY7G9vJ9jAEgUgS8qYK8tpGCK)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1_qng94vZNrEbZ0PKXaKegvlWyjU-Y32N)
+- 4.x Issues<br />
+![](https://drive.google.com/uc?export=view&id=1kVDfD4l4E7_9H9AHhaed4ev2e2XRMJXy)
+
+***
+## Nov02: Backlog Refinement
+**Attendance**
+- Junaid, Oleksii, Alex, Mike, Muhammad
+
+**Backlog Refinement**
+- Administrative Topics<br />
+![](https://drive.google.com/uc?export=view&id=1EpVKmP8laFSbLI9t3El7IHQXByuxIm8l)
+- 4.x Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1I_JMbXXzdQtbNtAxrVnCg0iCTDoT13hw)
+
+***
+---
 ## Oct24: Sprint Retro & Sprint Planning
 **Attendance**
 - Mike, Junaid, Muhammad, Oleksii, Alex
