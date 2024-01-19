@@ -60,7 +60,7 @@
 - Historical Velocity Graph<br />
 ![](https://drive.google.com/uc?export=view&id=1L12DmAHt1sq3HQhU6Ad5DWUWxZrfx9am)
 
-- <br />
+<br />
 
 **Sprint Planning (Jan 2-16)**
 - Discussion Topics<br />
