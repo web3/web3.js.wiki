@@ -1,3 +1,16 @@
+## Dec12: Backlog Refinement
+**Attendance**
+- Junaid, Oleksii, Alex, Mike, Muhammad, Santiago
+
+**Backlog Refinement**
+- Administrative Topics<br />
+![](https://drive.google.com/uc?export=view&id=1zPtoE8YCiMZys1mRUCNzWouGrhtgKF5L)
+- 4.x Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1bn7q6iypjPk4wtnCN4lVpQvv-20doWpU)
+- 4.x Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1ZR2tPFtEKf7oNkho7l_hDEkKHIx9vR0B)
+
+***
 ## Dec05: Sprint Retro & Sprint Planning
 **Attendance**
 - Mike, Muhammad, Oleksii, Alex, Santiago
