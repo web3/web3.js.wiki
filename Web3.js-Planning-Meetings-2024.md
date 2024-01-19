@@ -67,7 +67,7 @@
 ![](https://drive.google.com/uc?export=view&id=1ebqOv-JuY4R9jGPWbgS47kOl8RqoGA1Z)
 - Sprint Goals<br />
 ![](https://drive.google.com/uc?export=view&id=1J32ILNebkBhqvv3ZOlVbaFsaDW345OjG)
-- 4.x Issues<br />
+- Issues<br />
 ![](https://drive.google.com/uc?export=view&id=1DjL-OMgQiQZbHWzCSNYH1sF_l6-Ar81q)
 
 ***
