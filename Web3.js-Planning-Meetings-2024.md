@@ -1,4 +1,4 @@
-## Feb28: Sprint Retro & Sprint Planning
+## Jan16: Sprint Retro & Sprint Planning
 **Sprint Retro (Jan 2-16)**
 - Discussion on Sprint
 	- What Went Well<br />
