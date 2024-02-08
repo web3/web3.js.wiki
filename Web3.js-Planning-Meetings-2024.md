@@ -1,3 +1,46 @@
+## Jan30: Sprint Retro & Sprint Planning
+**Sprint Retro (Jan 16-30)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1Dto7fIgLW7fsITuK3glsiywiF04HlZY1)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=15_VLCz2bZ2FirEhtGC17uaLznubEBSrg)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=16pUBCVickbso--oAyV36XWsvqORim_A3)
+- Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=19-AEjLXSgHI8J1iLn6h0viDuFfoa_g2P)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1LrzXESrvujMruU64Bi-qY_OHu1O1ef0v)
+- Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1Za1_Llbc1Wlg34WLVqKIGHk5kKxqjQWa)
+- Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1KsVjy6UefXSc2kyT4BSYVkq9vUFLBlK8)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1g2eDmFnEjsiCoj9dPu4N_zbt8AYSS7z2)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=124Fosbld3pAz4gfWjJTQOUlwhOLy2r3Z)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=1QpTJf9rXhnRq0sa3XIq-vEwHuTmO25Os)
+- Trailing Velocity Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1mIAC7g98Y4suzuk8nqLvfTT9AdjrhlTS)
+- Review Time Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1bRTbGl5QioigT8ITdU8SJ-Xe5glaeO-_)
+- Average Community Response Graph<br />
+![](https://drive.google.com/uc?export=view&id=1rIAxV0rFcDJRwzrFcGyqu4_4RI4U40DB)
+
+- <br />
+
+**Sprint Planning (Jan 30-Feb 13)**
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=11_795ZAoNhz-VafxihdPCjDWUxf9NcpR)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1o5KlLypfb3lJgHPgxSeIE7b1yBMp6Iim)
+- Issues<br />
+![](https://drive.google.com/uc?export=view&id=1bA1Xxb81UiOF-dNYnohSkQLf0p7pMNL2)
+- Issues<br />
+![](https://drive.google.com/uc?export=view&id=1m-YXerVUf7ybpdv3T8F6aeLh_-LrSJQh)
+
+***
 ## Jan23: Backlog Refinement
 **Backlog Refinement**
 - Discussed Topics<br />
