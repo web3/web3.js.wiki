@@ -1,3 +1,11 @@
+## Feb20: Backlog Refinement
+**Backlog Refinement**
+- Administrative Topics<br />
+![](https://drive.google.com/uc?export=view&id=1tuUPPYyAL3EJ8rNTh54b6grjG9kfpQYF)
+- Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1gzs7m8Cme6Mqw_8vC6EQE4mies780Sgj)
+
+***
 ## Feb13: Sprint Retro & Sprint Planning
 **Sprint Retro (Jan 30-Feb 13)**
 - Discussion on Sprint
