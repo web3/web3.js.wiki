@@ -1,13 +1,9 @@
-## Feb27: Sprint Retro & Sprint Planning
-**Sprint Retro (Feb 13-27)**
-- Discussion on Sprint
-	- What Went Well<br />
-![](https://drive.google.com/uc?export=view&id=11S-1a8b9Ejx2wpkuyDt0ojD4fJ0CJz2S)
 ## Mar12: Sprint Retro & Sprint Planning
 **Sprint Retro (Feb 27-Mar 12)**
 - Discussion on Sprint
 	- What Went Well<br />
 ![](https://drive.google.com/uc?export=view&id=18agY8lp0PWsNgtekHeoGibi4FDYu_LcH)
+![](https://drive.google.com/uc?export=view&id=11S-1a8b9Ejx2wpkuyDt0ojD4fJ0CJz2S)
 - Issues - Closed<br />
 ![](https://drive.google.com/uc?export=view&id=1yCYVh3pvrpOxdQYMRRXVaJDgNdEkXvrC)
 - Issues - Closed<br />
