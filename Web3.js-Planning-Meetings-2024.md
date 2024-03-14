@@ -1,3 +1,91 @@
+## Feb28: Sprint Retro & Sprint Planning
+**Sprint Retro (Feb 27-Mar 12)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=18agY8lp0PWsNgtekHeoGibi4FDYu_LcH)
+- Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1yCYVh3pvrpOxdQYMRRXVaJDgNdEkXvrC)
+- Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1va8YytqFZDUEHjC5nj_oH4A8EqVM_GFC)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1Hl2oI-kW8EYjn6s2ONO6DZFqMvNTN4Tq)
+- Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=10lh6EJgtplkTZi-HvyJuOJ0WU3iGjQTP)
+- Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1LuGT_BV3psdlyWikOefkRMQ1fiNVY1Sw)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1XLZ4QlwYBqF3ZLHgif4Kg50K0BS2O3vS)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1Z-FR5cxVysNOGQ8grv_PZBpbljICw1Na)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=1mY7Vc0JXGSksyq0gUedPr8izEiB5oZU7)
+- Trailing Velocity Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1qvgCIUCWnE0htOgeOQr3jvp5SU_YLHcu)
+- Review Time Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1g3ptJgQd2Z7-8u6F4hchdEsQ7eOdYaFk)
+- Average Community Response Graph<br />
+![](https://drive.google.com/uc?export=view&id=1Yslx2qr1NePJsfD0K9Ek_RNc1ZkA3yoC)
+
+- <br />
+
+**Sprint Planning (Mar 12-26)**
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1qnK-qceV34Q1regDDjlsSg-Qb6-NupGn)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1QYJxXs4wJp7OTcXDKki9ebb2p83HeWnj)
+- Issues<br />
+![](https://drive.google.com/uc?export=view&id=1tSchBuwXdzRsXcGIYGIQoX9v9JiD_nhQ)
+
+***
+## Mar05: Backlog Refinement
+**Backlog Refinement**
+- Administrative Topics<br />
+![](https://drive.google.com/uc?export=view&id=1lH-p7_RPAGjuC9V_HUZWWNnJIezRhCyO)
+- Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1Y8S0wfDVyd9to7wcnI27WWkChNjCor9a)
+
+***
+## Feb27: Sprint Retro & Sprint Planning
+**Sprint Retro (Feb 13-27)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=11S-1a8b9Ejx2wpkuyDt0ojD4fJ0CJz2S)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1soY2H6bELOvb4PMTfmqRRmgabSGnoVsF)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=1-iKj8TmFxe4VHbWCWcF0G6hMifDR1bAz)
+- Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1XUgQ4uTIgjMX5ot_ZRUcvXdN0Q7Kf2nb)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1hysthhyQiOwr6oAW2dnwPg4zJK1Vq13q)
+- Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1qivojrqhekX7XX9l1vzGdudWOcdQGxQZ)
+- Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1WKfFOv3_PZo-zHI93pVSF9Kaz2jR1h8T)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1jFaodH3w0g4cR_khNoNY1HucURtKymwb)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1xB4MHavZ6GcS-KQeXlMsjNjq8yisUtyA)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=1CepZPDLATibBoyKSjgL2owXh9bPc5ftr)
+- Trailing Velocity Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1ilTEpExOahEnXmRpUF8MBbQOgIznQjbF)
+- Review Time Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1joPCOy91B5eLyKgcCt2qzDwprexGhFi6)
+- Average Community Response Graph<br />
+![](https://drive.google.com/uc?export=view&id=1LCe4y35Pq_aHzsSIK91NghsS2rk3NxgH)
+
+- <br />
+
+**Sprint Planning (Feb 27-Mar 12)**
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1G3Zc5exv2hww_26UCJfSWlb715bMcvFL)
+- Issues<br />
+![](https://drive.google.com/uc?export=view&id=1TeWJnrO0g3q37r-QGz9Geas5b-1IH1LD)
+- Issues<br />
+![](https://drive.google.com/uc?export=view&id=1HxA5Zbz7CnhN_TTyXPUd2vsvu7J0g2iu)
+
+***
 ## Feb20: Backlog Refinement
 **Backlog Refinement**
 - Administrative Topics<br />
