@@ -1,3 +1,13 @@
+## Apr16: Backlog Refinement
+**Backlog Refinement**
+- Reducing Web3.js Size Ideas<br />
+![](https://drive.google.com/uc?export=view&id=1CZQRa6RO_7MsVXsbZ9ndRQNGNe92SOVQ)
+- Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1YXPswlPcK1_PruZze85C-LRUr1UY3MLT)
+- Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1Hti448c71beIjVyPeDBn3z2dgZbMzyaa)
+
+***
 ## Apr03: Backlog Refinement
 **Backlog Refinement**
 - Administrative Topics<br />
