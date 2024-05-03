@@ -1,3 +1,48 @@
+## Apr30: Backlog Refinement
+**Backlog Refinement**
+- Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1gS4dNH7QOs7EqLFTatTZIPErbM3IkrBf)
+
+***
+## Apr23: Sprint Retro & Sprint Planning
+**Sprint Retro (Apr 9-23)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1-TWv7AWhMZz4oMVT17z7IgCZyeWmJC3p)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1CIABWgWnnaRkUSb_CzNYDrI1B0Xxe2m0)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=1qDmCwPStRZaksb2A5-geF11A185JbYwv)
+- Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1xloodKdNmg5uKUc72X8ZNRqutuqoqW1z)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1jRZ3fS9ck9XUyAR9pGmZ83oERJ6YTY7p)
+- Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1ygwEBXKzWkLd4MmyV1dh_gZRGMDc2TT-)
+- Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1AJk3MwxZyj3rCHJV3DnbYVQkFNWeQ0wJ)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1eki7PoMWp6sPDuCoeGcpa6IjHXMD8xcA)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1TerDY-kTcACF98NLOxgs_XgjxyJgTK3f)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=1lGGQUR3P93vUBV-V4q86WZHk0xI-fcVR)
+- Trailing Velocity Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1Nir7fcg4a6V34njEUEwNpJsHV9CCnmJX)
+- Review Time Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=14zaIatY3ZrzA-vxe-ZpaqyMB81HUqB9T)
+- Average Community Response Graph<br />
+![](https://drive.google.com/uc?export=view&id=1UB9Ab07bQgOTwxwEVyigFhyvt4uinO41)
+
+- <br />
+
+**Sprint Planning (Apr 23-May 7)**
+- Issues<br />
+![](https://drive.google.com/uc?export=view&id=1DL-xhIpnnK_cQGIYOIfVPPQhEYTxFn2C)
+- Issues<br />
+![](https://drive.google.com/uc?export=view&id=1zU1XVhPF8YjijukunKZ5-1Q1qoxe564y)
+
+***
 ## Apr16: Backlog Refinement
 **Backlog Refinement**
 - Reducing Web3.js Size Ideas<br />
