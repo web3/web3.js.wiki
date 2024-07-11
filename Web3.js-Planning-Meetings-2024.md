@@ -1,3 +1,50 @@
+## Jul09: Backlog Refinement
+**Backlog Refinement**
+- Administrative Topics<br />
+![](https://drive.google.com/uc?export=view&id=1AxR0DHCTKp3FQZfJmfC3_9lL1fhMr9S0)
+- Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1Iuuh-LevvFsnIQ17PJHTqB0NjGINop3y)
+
+***
+## Jun18: Sprint Retro & Sprint Planning
+**Sprint Retro (Jun 4-18)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1dXOFjtpvTY-A_bE6TQ1S2Xd3miBnEPs2)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1zGJQBbS8bfQNcWgVgJZpVKK6uzXoTSmL)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=1d6JLMnGuetfkRyQYb21xk_VqEHBSDGuK)
+- Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1whqqJJIcCpT66ZsjoLJef6yAMAN_pESF)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1xwz7SP9SZZfvMxtQ3ZVb9a6pJHUV5LTP)
+- Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1ftvXuceLXFfbF_T8nxGzVE-fvDPja76G)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=10PlrDgBsqhCXk6a8eLvVTYHnMMOof-Xo)
+- Burn Down Graph<br />
+![](https://drive.google.com/uc?export=view&id=1cm9xGdc8SMaWBjB78cl8B3M7MxW1YfiE)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1SUSTHBvyfMlMgBKfFPsRaOZwE-0wjo-D)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=1ziJQfuPXes08drHZxE5XqZQMVJgCVkAX)
+- Trailing Velocity Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1QvzVxKlIXuzEOBMj3-3uhQ22fsdEllc3)
+- Review Time Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=13qzEkZKIkoRDHRmWD64LsddfGgTM5okr)
+- Average Community Response Graph<br />
+![](https://drive.google.com/uc?export=view&id=14UvWbx_PXi8WKTiRDrKf_LrMuIb4mbJ1)
+
+- <br />
+
+**Sprint Planning (Jun 18-Jul 2)**
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1_e9cVEsfAwYlOzGXFI2OjmRdXucWv4wh)
+- Issues<br />
+![](https://drive.google.com/uc?export=view&id=1wcwGEjRZDsPc11NY1ncZNNeuyxYX4NIr)
+
+***
 ## May14: Backlog Refinement
 **Backlog Refinement**
 - Administrative Topics<br />
