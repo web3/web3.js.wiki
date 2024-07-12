@@ -7,6 +7,43 @@
 
 ***
 ## Jun18: Sprint Retro & Sprint Planning
+**Sprint Retro (Jun 18-Jul 2)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1KGsj7jgBAvdLJtl4rPcSv1JKMDvqrWVa)
+- Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1_1IU2D5GyVmmS36jSurMTHS3CxPhFOx5)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1e_S2JBXIXzi8xIf0fv3o8kAdTS5-SnRt)
+- Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1U0DXnRm984XVjcNCMtn9aGx95OkNcuDu)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=18CWrEySMDMa1XosH1nX25QwZlLUq6_Pf)
+- Burn Down Chart<br />
+![](https://drive.google.com/uc?export=view&id=1u2TWpITtWwH8SFVmSpYj64llMelfTRSl)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1ayvTZTu2DFc2zbtL2i0LWBxkPg1o5ZTv)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=1pQCwYqlnnwVkaXY4P26ywip19Rl0NC66)
+- Trailing Velocity Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=12tqu-1l2kwBBeC2mhqY9rHdQI5ZJwYNL)
+- Review Time Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1v1dHnk9CvWkF7UBUMftqLgtLUEjvGiPR)
+- Average Community Response Graph<br />
+![](https://drive.google.com/uc?export=view&id=1loThtpk-X2Z3pgfx2ir0XzgCRGgKv1uw)
+
+- <br />
+
+**Sprint Planning (Jul 2-16)**
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1o6X4SU_MlcEob0p8UUHBviALFi8fcmxa)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=12bLN4nQEqJJM52wGIMETOdC0Bxgs-3nq)
+- Issues<br />
+![](https://drive.google.com/uc?export=view&id=12zDVodF8uB6zPQwhLEx4XbwCKMQWV5RU)
+
+***
+## Jun18: Sprint Retro & Sprint Planning
 **Sprint Retro (Jun 4-18)**
 - Discussion on Sprint
 	- What Went Well<br />
