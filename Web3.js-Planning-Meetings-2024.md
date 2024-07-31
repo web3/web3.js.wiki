@@ -1,3 +1,47 @@
+## Jul30: Sprint Retro & Sprint Planning
+**Sprint Retro (Jul 16-30)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1IRWD4TOMrzV_Sg0TlLWMBqSMXhh_nP1A)
+- Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1GXrXXSbk_Hi_-ZWNDts_OXYxII1nQgmY)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1q2qAWcpDOC1BrPtpGlOcfQeGTWXdGvrX)
+- Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1cXdwEx8TSulS4EfEk4kCE9gLwQypSeVw)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1kVKMMv1xMMpXD7SAFGC2b0gPOVpWvgK4)
+- Burn Down Graph<br />
+![](https://drive.google.com/uc?export=view&id=16ITzL78X7HUs6pVXVTV5wVki1zPAa3_0)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1LUxKrILsq257QbAMBXDINaNWT1JXsijm)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=1uIyPniii_w7im5Fzhp0htQRKjVXB15oU)
+- Trailing Velocity Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1HJv50OO1B4CwbHTyhOu2wVoM6zuvXmh3)
+- Review Time Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1-UdW5_U66m44Iv8atBq_B2_woF5o8cEO)
+- Average Community Response Graph<br />
+![](https://drive.google.com/uc?export=view&id=1Mc79423_t9Z08vzc8_cb_MywhWf634LW)
+
+- The sprint stats are down, but that's only temporary while the team resources thin while some are finishing up on a zkSync plugin.  Stay tuned for updates.<br />
+
+**Sprint Planning (Jul 30-Aug 13)**
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=185pPsmhWrtDWh1LMDQdiHW41cqMP3jT-)
+- Issues<br />
+![](https://drive.google.com/uc?export=view&id=1cXdwEx8TSulS4EfEk4kCE9gLwQypSeVw)
+
+***
+## Jul23: Backlog Refinement
+**Backlog Refinement**
+- Administrative Topics<br />
+![](https://drive.google.com/uc?export=view&id=16EOAdqUE0ooaDa0uI9Gkv1_oZsT2S6TB)
+- Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1rW2KZDXPm2SFVPCFsClM6b2rRs1GJNgR)
+)
+
+***
 ## Jul16: Sprint Retro & Sprint Planning
 **Sprint Retro (Jul 2-16)**
 - Discussion on Sprint
