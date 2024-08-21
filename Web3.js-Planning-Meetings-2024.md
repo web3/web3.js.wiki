@@ -1,3 +1,11 @@
+## Aug20: Backlog Refinement
+**Backlog Refinement**
+- Administrative Topics<br />
+![](https://drive.google.com/uc?export=view&id=103IyACrqbS5As2pzCymzNZ0cDHwTMQZU)
+- Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1xorQ717JKcSYf0LwPxVpk6EMBaOUPyjV)
+
+***
 ## Aug13: Sprint Retro & Sprint Planning
 **Sprint Retro (Jul 30-Aug 13)**
 - Discussion on Sprint
