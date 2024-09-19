@@ -1,4 +1,55 @@
-## Sep01: Backlog Refinement
+## Sep17: Backlog Refinement
+**Backlog Refinement**
+- Administrative Topics<br />
+![](https://drive.google.com/uc?export=view&id=1LjNdTwSexU4hLrGbNhuD5_hv7EmOWSPG)
+- Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1Rb3FM5p4zC6d6ztQej6fYia7GnmNbT_h)
+
+***
+## Sep10: Sprint Retro & Sprint Planning
+**Sprint Retro (Aug 27-Sep 10)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1EhYPkE4vmh8ZvXzMASttG7ovVnCEnQ1-)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1YWBRYVAgPPjwCn8kpyCK67Id1W9aQ3Ws)
+- Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1jGIiIE511h1S3M9Z6NfHW-MAQTbchYS8)
+- Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1N6KmUw7PUjez0P3TR6IeyO65FdjqfwKf)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1F1rL4kuFXNx8p_pMHWKsDWjLMnm-ws60)
+- Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1AFrdsiQY2BMaJvJiKacp2CmVSVvJjIl0)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1hVpBf2vO5DIB3SKdDS7LsE5Jpzxst1HX)
+- Burn Down Graph<br />
+![](https://drive.google.com/uc?export=view&id=1EtMOYI9S34SJyon4dBKmWvSJ8clWFt54)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1xSN4_7gYWevDs__03v-PJ2w0pOx9HqfS)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=1Gm7zOe5SW6R94o2iyn55eBtEzATvtWU_)
+- Trailing Velocity Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1GrTTi8QJG3ksPIQ6ZGRqQ7wMw7SLYsBX)
+- Review Time Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1Yg1WCRp_nQRZaDtL1hBuJWOO_w1JpTV1)
+- Average Community Response Graph<br />
+![](https://drive.google.com/uc?export=view&id=12sljfeUnNleVHcF_ABmpwJetw39QBvYz)
+
+- <br />
+
+**Sprint Planning (Sep 10-24)**
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1tN0u5sh28_sSkL-UdkvQ6fQL4kIXFy6y)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1iuTsSglTdf86yBzsPRBeIZXN6fDEjqIz)
+- Issues<br />
+![](https://drive.google.com/uc?export=view&id=1uKfCgBT9q1Bvno2RRh1hD53hrjrNQqpr)
+- Issues<br />
+![](https://drive.google.com/uc?export=view&id=1cLgDeY2muzeNPPzXfNsWvMgGb3N9uv9J)
+
+***
+## Sep03: Backlog Refinement
 **Backlog Refinement**
 - Discussed Topics<br />
 ![](https://drive.google.com/uc?export=view&id=1EhYPkE4vmh8ZvXzMASttG7ovVnCEnQ1-)
