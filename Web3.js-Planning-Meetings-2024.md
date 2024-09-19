@@ -1,3 +1,54 @@
+## Sep01: Backlog Refinement
+**Backlog Refinement**
+- Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1EhYPkE4vmh8ZvXzMASttG7ovVnCEnQ1-)
+
+***
+## Aug27: Sprint Retro & Sprint Planning
+**Sprint Retro (Aug 13-27)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1uGxvrUqdmMp_vp0OtxFhEEXFFnJ4e_c1)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1Q4L0tNt3fsVDCsum08YLRxZrAWmVeEaP)
+	- Action Items<br />
+![](https://drive.google.com/uc?export=view&id=1Zb1Uj9w-XfRZNjrtsJ7VWUZJEF5WwktG)
+- Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1DhBfxZnjT8DbRp3dW36dQN23f3Job6ge)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=17j6c5tI0hROXjA_5V22mWyvnI18OC6m9)
+- Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1tkvyOrOy_GDgQgrP8A8xD-di9xMpUoza)
+- Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1pSoV-3c_4jTXtQiJ0QeH3RvRubDzFGcE)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1bVTjbIwqvWjWZ9I70jNoIQdfdNRbQjn-)
+- Burn Down Graph<br />
+![](https://drive.google.com/uc?export=view&id=1l5W_awUz4A61A9qvvizFH8BZDBKA_ISW)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1st7bLHqXG3TIqfQuqvTFJsstVXj4KSQF)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=18Hkzy5SI9bJxtjSOnXHSmZgtSo450X9N)
+- Trailing Velocity Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=19kza-L5SGohlRdlNvJYI0wcCqUa_-mzR)
+- Review Time Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1SZNYIdSSd_oXUxcpqXd92tOhFpeAsUo8)
+- Average Community Response Graph<br />
+![](https://drive.google.com/uc?export=view&id=1EcK5f0-WGKegBnxFo3dlSMPj4cTdbTz-)
+
+- <br />
+
+**Sprint Planning (Aug 27-Sep 10)**
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=1EYm2l2XA1R3Ab5Fiuhr3NRAdL1XabcJR)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1ms8DTICUYaLnt5CXV0VwncNwia9UMq1S)
+- Issues<br />
+![](https://drive.google.com/uc?export=view&id=1W-457fX-ry2lYeG3ReOVBFj47Y7OMhGP)
+- Issues<br />
+![](https://drive.google.com/uc?export=view&id=1-wID5uJefG4gC2oKgKbnog0wCqE1NrXT)
+
+***
 ## Aug20: Backlog Refinement
 **Backlog Refinement**
 - Administrative Topics<br />
