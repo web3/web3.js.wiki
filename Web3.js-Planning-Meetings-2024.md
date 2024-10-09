@@ -1,4 +1,14 @@
-## Feb28: Sprint Retro & Sprint Planning
+## Oct1: Backlog Refinement
+**Backlog Refinement**
+- Administrative Topics<br />
+![](https://drive.google.com/uc?export=view&id=1jnUcElbkboZLYZF2rgG9tF9T_XdY9uGp)
+- Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1if9EHgTBfnemVjvt4vodt-D27az7V6_3)
+- Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1mzOzFjFuBnAVY66zxpc-cyIf0XSAhMUp)
+
+***
+## Sep24: Sprint Retro & Sprint Planning
 **Sprint Retro (Sep 8-24)**
 - Discussion on Sprint
 	- What Went Well<br />
