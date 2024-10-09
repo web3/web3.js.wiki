@@ -7,7 +7,7 @@
 - Discussed Topics<br />
 ![](https://drive.google.com/uc?export=view&id=1mzOzFjFuBnAVY66zxpc-cyIf0XSAhMUp)
 
-- "We added a new team member!  Welcome Kris!"
+"We added a new team member!  Welcome Kris!"
 ***
 ## Sep24: Sprint Retro & Sprint Planning
 **Sprint Retro (Sep 8-24)**
