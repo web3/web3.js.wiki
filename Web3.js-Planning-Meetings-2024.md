@@ -1,3 +1,52 @@
+## Oct29: Backlog Refinement
+**Backlog Refinement**
+- Administrative Topics<br />
+![](https://drive.google.com/uc?export=view&id=1DD0kv5CuFu4y4sHUQhDSVUlByOWxA2IV)
+- Discussed Topics<br />
+![](https://drive.google.com/uc?export=view&id=1nCPGknHZLb2fmVVlxsxRfR4yGzBtd539)
+
+***
+## Oct22: Sprint Retro & Sprint Planning
+**Sprint Retro (Oct 8-22)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1gU67dNEaNmorbZFFMFdtScvBobPNvMpf)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1qUjIU3Vf1tUygtQfseAGzvBMikaRAJie)
+- Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1phnUkXLIQTl83EXuV6IK26-SYUqPaFR5)
+- Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=11BEYTisi9pRwt0vIBb9oiV5uWl05Ytom)
+- Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1PJGiNVc-kfI29paum3OvE_MqOLxhIhS6)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1radK0GbUGoX0_c66o45U0v3b3ICXvxa0)
+- Burn Down Graph<br />
+![](https://drive.google.com/uc?export=view&id=1AJfn8nKyfg3FN8jXJb3pV5pp4Z6tv0mR)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1Np2_OkCKWMaDRnD_nSKrGbpVuMBJ3w_o)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=1-t4jlx_D5txbx-_oBaeOUTHQmfaXHN3C)
+- Trailing Velocity Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1oKqX9fyra3ta58yBSc-Xjv3HLdTSo9Fo)
+- Review Time Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=101g_5QsVU0lF1czglzg_EC-jCcwxW147)
+- Average Community Response Graph<br />
+![](https://drive.google.com/uc?export=view&id=1ot4dqTE4zsqcs-8rDM7g3mYDBtdwno2P)
+
+- <br />
+
+**Sprint Planning (Oct 22-Nov 5)**
+- Discussion Topics<br />
+![](https://drive.google.com/uc?export=view&id=15FL4o0GmPrrupWf1tJNxzFqMvEoI05Bu)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1kFoLLKSxbKyVM85JLD3i8ku5RoU8rY7F)
+- Issues<br />
+![](https://drive.google.com/uc?export=view&id=1ym5ajTmWOHd0_V_q-JWaJLBqUoz0wY4n)
+- Issues<br />
+![](https://drive.google.com/uc?export=view&id=1ILErQOs3PWYRGe1FeUBSLq3N64PvNS_b)
+
+***
 ## Oct15: Backlog Refinement
 **Backlog Refinement**
 - Administrative Topics<br />
