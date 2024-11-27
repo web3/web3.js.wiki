@@ -1,3 +1,42 @@
+## Nov05: Sprint Retro & Sprint Planning
+**Sprint Retro (Oct 22-Nov 5)**
+- Discussion on Sprint
+	- What Went Well<br />
+![](https://drive.google.com/uc?export=view&id=1QcHdOOoA56HGpR8cdrEcOsbyll8OtZ_f)
+	- Things to Improve<br />
+![](https://drive.google.com/uc?export=view&id=1XAMTOxk0jOtHhL8R60TQq5P3bRFz1-gb)
+- Issues - Closed<br />
+![](https://drive.google.com/uc?export=view&id=1nK2iToUNnykxUoyuHpDYnUa9f8J6AQlz)
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1udEDNe_eAnp5tm1B_rBdzd55oHYf5KXn)
+- Issues Open<br />
+![](https://drive.google.com/uc?export=view&id=1g6obUG7gcu7uPatI_COXcg2IBCW-BIY1)
+- Statistics<br />
+![](https://drive.google.com/uc?export=view&id=1NO3c5txDKYN4wZHAOkpSx1v37KeMGUwb)
+- Burn Down Graph<br />
+![](https://drive.google.com/uc?export=view&id=1ryQhi06XbVFHFrGhL9vAlF-0k-jMTCX5)
+- Historical Cycle Time Graph<br />
+![](https://drive.google.com/uc?export=view&id=1hRyHNZP0pze0pf0BIZllFg8cShEOOBzX)
+- Historical Velocity Graph<br />
+![](https://drive.google.com/uc?export=view&id=1KUstCTOx3Jy5MArdU6OZyhsml0o074Gm)
+- Trailing Velocity Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1DxwFP-kP8HFhD08RvKfLEsx6OqDEch8N)
+- Review Time Average Graph<br />
+![](https://drive.google.com/uc?export=view&id=1aZpI-cKK8OZ-8Q13yxOxzbBFlROOEimv)
+- Average Community Response Graph<br />
+![](https://drive.google.com/uc?export=view&id=14XhfB7iy8cdgA47P_xDfwmfL3R3lmcow)
+
+- <br />
+
+**Sprint Planning (Nov 5-19)**
+- Sprint Goals<br />
+![](https://drive.google.com/uc?export=view&id=1N40jupQ4Cre0i3qA4gPDB1s0xDGC_EAQ)
+- Issues<br />
+![](https://drive.google.com/uc?export=view&id=1S7NlrWF_qIrFV33AbqsScYVpzlyBoD5u)
+- Issues<br />
+![](https://drive.google.com/uc?export=view&id=1d3U957mvHaOKGMkTYZKQ86U2d0FWI5XC)
+
+***
 ## Oct29: Backlog Refinement
 **Backlog Refinement**
 - Administrative Topics<br />
